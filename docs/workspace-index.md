@@ -1,0 +1,60 @@
+# Sentinel IT Asset Logistics — Workspace Index
+
+**Last updated:** 2026-07-08
+**Canonical workspace:** `/home/ubuntu/work/sentinel-it-asset-logistics`
+**GitHub repo:** `mbgulden/sentinel-it-asset-logistics`
+
+This repository is the canonical home for Sentinel IT Asset Disposal / Sentinel IT Asset Logistics business operations, resale tooling, ITAD workflow docs, partner research, and OKF notes.
+
+The older loose folder `/home/ubuntu/work/sentinel-itad` has now been copied into this canonical repo. Treat that old folder as **legacy source material**, not the project source of truth.
+
+## Directory map
+
+| Path | Purpose |
+|---|---|
+| `docs/operations/` | Pickup, transport, intake, bin placement, chain-of-custody, downstream workflow. |
+| `docs/outreach/` | MSP/client outreach kits and scripts. |
+| `docs/partners/` | Recycler, downstream, R2v3/NAID-adjacent partner research. |
+| `docs/resale/` | Listing, liquidation, eBay setup, Marketplace workflow. |
+| `docs/sial-resale-inventory.md` | Current generated resale inventory snapshot. |
+| `docs/separation-from-sovereign-sentinel.md` | Boundary between SIAL and Sovereign Sentinel homelab/inventory tooling. |
+| `docs/google-drive-extraction-todo.md` | Remaining Google Drive/Gemini source extraction checklist. |
+| `ops/` | Scripts for valuation, listing automation, shipping, and future ITAD operations. |
+| `okf/` | OKF project bundle: indexes, audits, research notes. |
+
+## Migrated from `/home/ubuntu/work/sentinel-itad`
+
+| Legacy source | Canonical destination |
+|---|---|
+| `docs/msp_outreach_kit.md` | `docs/outreach/msp_outreach_kit.md` |
+| `docs/subcontract_loop_workflow.md` | `docs/operations/subcontract_loop_workflow.md` |
+| `docs/sentinel_bin_placement_terms.md` | `docs/operations/sentinel_bin_placement_terms.md` |
+| `docs/downstream_partners_research.md` | `docs/partners/downstream_partners_research.md` |
+| `docs/facebook_marketplace_listing_guide.md` | `docs/resale/facebook_marketplace_listing_guide.md` |
+| `docs/dl380_liquidation_kit.md` | `docs/resale/dl380_liquidation_kit.md` |
+| `docs/ebay_setup_checklist.md` | `docs/resale/ebay_setup_checklist.md` |
+| `ops/ebay_test_listing.py` | `ops/ebay_test_listing.py` |
+| `ops/ship.py` | `ops/ship.py` |
+
+## Intentionally not migrated
+
+| Legacy path | Reason |
+|---|---|
+| `/home/ubuntu/work/sentinel-itad/.env` | Sensitive local credentials/config. Never commit. Recreate from documented setup if needed. |
+| `/home/ubuntu/work/sentinel-itad/ops/__pycache__/` | Generated Python bytecode. |
+
+## Source-of-truth rule
+
+Future work should modify files in this canonical repo. If the old `/home/ubuntu/work/sentinel-itad` folder contains a newer edit, first copy or merge that content into this repo, then continue here.
+
+Do **not** create a third Sentinel ITAD workspace. We have enough little piles already.
+
+## Still pending consolidation
+
+1. Summarize and ingest the two primary Google Drive docs:
+   - `Sentinel IT Asset Logistics: Plan`
+   - `Sentinel IT: ITAD Data Sanitization & Hardware Disposal Protocol`
+2. Build a SIAL-specific deduped lead/contact view from existing AI-consulting lead data.
+3. Extend `ops/valuation.py` for Michael's current top inventory list.
+4. Configure drive-wiping tools/processes before making stronger compliance claims.
+5. Push/PR the `ned/GRO-603` consolidation branch so GitHub reflects the local canonical workspace.

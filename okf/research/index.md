@@ -24,11 +24,18 @@ Project-specific reference research.
 
 ## Existing related artifacts outside this OKF folder
 
-These are not duplicated here; they should be treated as upstream/reference material and synced forward when changed:
+These are now available in the canonical workspace; legacy paths remain listed in the content map for traceability:
 
+- `docs/workspace-index.md`
 - `docs/separation-from-sovereign-sentinel.md`
 - `docs/sial-resale-inventory.md`
+- `docs/operations/subcontract_loop_workflow.md`
+- `docs/operations/sentinel_bin_placement_terms.md`
+- `docs/outreach/msp_outreach_kit.md`
+- `docs/partners/downstream_partners_research.md`
+- `docs/resale/facebook_marketplace_listing_guide.md`
+- `docs/resale/dl380_liquidation_kit.md`
+- `docs/resale/ebay_setup_checklist.md`
 - `ops/valuation.py`
-- `/home/ubuntu/work/sentinel-itad/docs/msp_outreach_kit.md`
-- `/home/ubuntu/work/sentinel-itad/docs/subcontract_loop_workflow.md`
-- `/home/ubuntu/work/sentinel-itad/docs/downstream_partners_research.md`
+- `ops/ebay_test_listing.py`
+- `ops/ship.py`

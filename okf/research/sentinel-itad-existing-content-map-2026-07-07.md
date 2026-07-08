@@ -29,16 +29,37 @@ Root: `/home/ubuntu/work/sentinel-it-asset-logistics`
 | `docs/separation-from-sovereign-sentinel.md` | Architecture boundary | Keeps SIAL business docs separate from Sovereign Sentinel homelab source-of-truth while allowing reuse of inventory/testing/pricing/listing/shipping tooling. |
 | `docs/sial-resale-inventory.md` | Resale inventory snapshot | Generated top-value resale inventory. Current snapshot includes Nvidia A10, HP Z4 G4, HP DL380 Gen10 barebone, Samsung 870 EVO. |
 | `docs/google-drive-extraction-todo.md` | Drive extraction checklist | Records that Google Docs/Gemini conversations exist and must be extracted/summarized carefully. |
+| `docs/workspace-index.md` | Canonical workspace map | Consolidation map showing where legacy `sentinel-itad/` docs/scripts now live in this repo. |
+| `docs/operations/` | Operations docs | Migrated pickup/intake/subcontract/bin-placement workflows from legacy `sentinel-itad/`. |
+| `docs/outreach/` | Outreach docs | Migrated MSP outreach kit. |
+| `docs/partners/` | Partner research | Migrated downstream/R2v3 recycler research. |
+| `docs/resale/` | Resale docs | Migrated Marketplace, DL380 liquidation, and eBay setup docs. |
 | `ops/valuation.py` | Valuation automation | Deterministic comp-rate table and report generator. Extend this table rather than creating a second valuation source. |
+| `ops/ebay_test_listing.py` | eBay prototype | Migrated from legacy `sentinel-itad`; requires local credentials/config not committed. |
+| `ops/ship.py` | Shipping helper | Migrated from legacy `sentinel-itad`. |
 | `okf/index.md` | OKF spoke index | Project OKF index. |
 | `okf/research/index.md` | Research index | Lists current research notes. |
 | `okf/research/sentinel-itad-operating-brief-2026-07-07.md` | Current operating brief | Consolidates Michael’s July 7 input: capacity, brand, current stock, wipe gap, phone, vehicle/trailer/storage facts, and anti-duplication warning. |
 
 ## Secondary Sentinel ITAD worktree/docs
 
-Root: `/home/ubuntu/work/sentinel-itad`
+Legacy root: `/home/ubuntu/work/sentinel-itad`
 
-High-signal absolute references:
+**2026-07-08 status:** high-value legacy docs/scripts have been copied into canonical repo folders. Keep the legacy folder only as source material / cross-check reference. Do not continue active edits there.
+
+High-signal canonical destinations:
+
+- `docs/outreach/msp_outreach_kit.md`
+- `docs/operations/subcontract_loop_workflow.md`
+- `docs/operations/sentinel_bin_placement_terms.md`
+- `docs/partners/downstream_partners_research.md`
+- `docs/resale/facebook_marketplace_listing_guide.md`
+- `docs/resale/dl380_liquidation_kit.md`
+- `docs/resale/ebay_setup_checklist.md`
+- `ops/ebay_test_listing.py`
+- `ops/ship.py`
+
+High-signal legacy absolute references:
 
 - `/home/ubuntu/work/sentinel-itad/docs/msp_outreach_kit.md`
 - `/home/ubuntu/work/sentinel-itad/docs/subcontract_loop_workflow.md`
@@ -121,6 +142,7 @@ Important: these leads are currently AI-consulting-positioned. For SIAL, reuse t
 3. **Link the lead/contact net** from SIAL OKF to the AI consulting/research lead artifacts, then decide whether to create a SIAL-specific deduped lead view.
 4. **Extend, do not replace, `ops/valuation.py`** with Michael’s listed inventory classes: HP DL360 Gen9, Dell T430, Dell R710, HP 4K monitors, enterprise 200GB SSDs, 10G/16G fiber cards/transceivers.
 5. **Avoid overclaiming compliance** until sanitization tooling, serial logs, downstream certificates, and insurance are actually operational.
+6. **Push or PR `ned/GRO-603`** after review so GitHub reflects the local consolidated workspace.
 
 ## Dedupe rule for future agents
 
