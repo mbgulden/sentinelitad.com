@@ -1,9 +1,9 @@
-# SIAL Resale Inventory — Top 5 Highest-Value Homelab Items
+# SIAL Resale Inventory Valuation
 
-**Generated:** 2026-06-25 19:24 UTC  
-**Source:** `~/work/homelab/inventory.json`  
-**Linear issue:** [GRO-603](https://linear.app/growthwebdev/issue/GRO-603)  
-**Generator:** `sentinel-it-asset-logistics/ops/valuation.py`  
+**Generated:** 2026-07-08 03:02 UTC
+**Source:** `~/work/homelab/inventory.json`
+**Linear issue:** [GRO-603](https://linear.app/growthwebdev/issue/GRO-603)
+**Generator:** `sentinel-it-asset-logistics/ops/valuation.py`
 
 > Valuation methodology: deterministic comp-rates table (see script header) joined to
 > decommissioned/standby assets from homelab inventory. No network calls; refresh
@@ -13,13 +13,13 @@
 
 ## Executive Summary
 
-- **Top 5 total estimated value:** $2,550 (range $1,895–$3,640)
+- **Top 12 total estimated value:** $2,550 (range $1,895–$3,640)
 - **All resellable items (n=4):** $2,550 mid-case
 - **Highest-value single item:** Nvidia A10 (24GB) (asset GPU-007, $1,800)
 
 ---
 
-## Top 4 Resale Items (only 4 matched; requested top 5)
+## Top 4 Resale Items (only 4 matched; requested top 12)
 
 | # | Asset | Item | Status | Low | Mid | High | Weight | Location |
 |---|-------|------|--------|----:|----:|-----:|-------:|----------|

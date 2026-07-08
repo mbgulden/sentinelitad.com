@@ -57,6 +57,6 @@ Do **not** create a third Sentinel ITAD workspace. We have enough little piles a
    - `Sentinel IT Asset Logistics: Plan` → done in `docs/strategy/sentinel-itad-business-plan-summary.md`
    - `Sentinel IT: ITAD Data Sanitization & Hardware Disposal Protocol` → done in `docs/compliance/data-sanitization-protocol-summary.md`
 2. Build a SIAL-specific deduped lead/contact view from existing AI-consulting lead data → initial view done in `docs/outreach/sial-lead-contact-view.md`.
-3. Extend `ops/valuation.py` for Michael's current top inventory list.
+3. Extend `ops/valuation.py` for Michael's current top inventory list → comp table coverage added for Dell 3620/T3620, HP DL360 Gen9, Dell T430, Dell R710, HP 4K monitors, 16GB server RAM, M.2 NVMe, enterprise 200GB SSDs, 40G/10G NICs, 16G FC HBAs, and transceivers.
 4. Configure drive-wiping tools/processes before making stronger compliance claims.
 5. Push/PR the `ned/GRO-603` consolidation branch so GitHub reflects the local canonical workspace.

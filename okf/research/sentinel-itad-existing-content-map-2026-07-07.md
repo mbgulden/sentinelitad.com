@@ -37,7 +37,7 @@ Root: `/home/ubuntu/work/sentinel-it-asset-logistics`
 | `docs/outreach/` | Outreach docs | Migrated MSP outreach kit. |
 | `docs/partners/` | Partner research | Migrated downstream/R2v3 recycler research. |
 | `docs/resale/` | Resale docs | Migrated Marketplace, DL380 liquidation, and eBay setup docs. |
-| `ops/valuation.py` | Valuation automation | Deterministic comp-rate table and report generator. Extend this table rather than creating a second valuation source. |
+| `ops/valuation.py` | Valuation automation | Deterministic comp-rate table and report generator. Coverage now includes Michael's current target classes: Dell 3620/T3620, HP DL360 Gen9, Dell T430/R710, HP 4K monitors, 16GB server RAM, M.2 NVMe, enterprise 200GB SSDs, 40G/10G NICs, 16G FC HBAs, and optics/transceivers. |
 | `ops/ebay_test_listing.py` | eBay prototype | Migrated from legacy `sentinel-itad`; requires local credentials/config not committed. |
 | `ops/ship.py` | Shipping helper | Migrated from legacy `sentinel-itad`. |
 | `okf/index.md` | OKF spoke index | Project OKF index. |
@@ -143,7 +143,7 @@ Important: these leads are currently AI-consulting-positioned. For SIAL, reuse t
    - `Enterprise ITAD Data Sanitization & Hardware Disposal Protocol` -> `docs/compliance/data-sanitization-protocol-summary.md`
 2. **Keep strategic reports summarized, not copied raw** because they are very large and mix ITAD with AI consulting, Asset Forge, psychology, and images. See `docs/strategy/google-drive-gemini-source-map.md` for current Drive/Gemini map.
 3. **Lead/contact net linked into SIAL** via `docs/outreach/sial-lead-contact-view.md`. Before new lead generation, verify/dedupe against the source artifacts listed there.
-4. **Extend, do not replace, `ops/valuation.py`** with Michael’s listed inventory classes: HP DL360 Gen9, Dell T430, Dell R710, HP 4K monitors, enterprise 200GB SSDs, 10G/16G fiber cards/transceivers.
+4. **Valuation table now covers Michael’s listed inventory classes**: HP DL360 Gen9, Dell T430, Dell R710, HP 4K monitors, 16GB server RAM, M.2 NVMe, enterprise 200GB SSDs, 10G/16G fiber cards/transceivers, and 40G NICs. Next valuation work should refresh prices from live sold comps, not create another calculator.
 5. **Avoid overclaiming compliance** until sanitization tooling, serial logs, downstream certificates, and insurance are actually operational.
 6. **Push or PR `ned/GRO-603`** after review so GitHub reflects the local consolidated workspace.
 

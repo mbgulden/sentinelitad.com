@@ -14,6 +14,7 @@ data is gathered.
 
 Usage:
     python3 valuation.py [--inventory PATH] [--out PATH] [--top N]
+    python3 valuation.py --list-comps
 """
 from __future__ import annotations
 import argparse
@@ -43,6 +44,30 @@ COMP_RATES: list[dict] = [
         "notes": "Barebone premium; +$40–60 with drive trays, +$30–50 with rails. SFF more desirable than LFF.",
     },
     {
+        "match": ["dl360 gen9", "dl360g9", "proliant dl360 g9"],
+        "category": "rack_server",
+        "label": "HP ProLiant DL360 Gen9",
+        "price_low": 80, "price_mid": 140, "price_high": 240,
+        "weight_lbs": 28,
+        "notes": "1U Gen9 server. Value depends heavily on CPU/RAM/trays; rails help local sale.",
+    },
+    {
+        "match": ["r710", "poweredge r710"],
+        "category": "rack_server",
+        "label": "Dell PowerEdge R710",
+        "price_low": 40, "price_mid": 80, "price_high": 150,
+        "weight_lbs": 55,
+        "notes": "Older 11th-gen homelab server. Prefer local pickup; part-out RAM/CPUs/NICs if complete unit does not move.",
+    },
+    {
+        "match": ["t430", "poweredge t430"],
+        "category": "tower_server",
+        "label": "Dell PowerEdge T430",
+        "price_low": 180, "price_mid": 300, "price_high": 500,
+        "weight_lbs": 65,
+        "notes": "Tower server has better SMB/local buyer fit than rack gear; advertise quiet office/server-room use.",
+    },
+    {
         "match": ["r740", "poweredge r740"],
         "category": "rack_server",
         "label": "Dell PowerEdge R740",
@@ -67,9 +92,9 @@ COMP_RATES: list[dict] = [
         "notes": "Xeon W + Quadro config commands premium. Test/verify GPU before listing.",
     },
     {
-        "match": ["precision t3620", "t3620"],
+        "match": ["precision t3620", "t3620", "dell 3620", "precision 3620"],
         "category": "workstation",
-        "label": "Dell Precision T3620",
+        "label": "Dell Precision T3620 / 3620 Workstation",
         "price_low": 80, "price_mid": 140, "price_high": 225,
         "weight_lbs": 18,
         "notes": "Steady seller. Xeon E3-v5/v6 + dedicated GPU adds $40–80.",
@@ -107,12 +132,36 @@ COMP_RATES: list[dict] = [
         "notes": "Premium workstation card.",
     },
     {
-        "match": ["connectx-3", "connectx-4", "mellanox nic", "mellanox connectx"],
+        "match": ["40gb nic", "40gbe", "40g nic", "40gb networking", "connectx-3", "connectx-4", "mellanox nic", "mellanox connectx"],
         "category": "nic",
-        "label": "Mellanox ConnectX-3/4 40/56GbE NIC",
+        "label": "40GbE Mellanox/Enterprise NIC",
         "price_low": 25, "price_mid": 45, "price_high": 80,
         "weight_lbs": 1,
         "notes": "Bulk lot economics: 10+ at $30 ea. Match bracket (PCIe x8/x16) to listing.",
+    },
+    {
+        "match": ["10gb nic", "10gbe", "10g nic", "10gb fiber", "x520", "x540", "x710", "intel 10g"],
+        "category": "nic",
+        "label": "10GbE Fiber/Copper NIC",
+        "price_low": 15, "price_mid": 30, "price_high": 60,
+        "weight_lbs": 1,
+        "notes": "High-volume homelab card. Sell pairs/lots with bracket notes and optics/cables separated.",
+    },
+    {
+        "match": ["16gb fc", "16g fc", "16gb fibre channel", "16g fibre channel", "qle2672", "emulex 16g"],
+        "category": "hba",
+        "label": "16Gb Fibre Channel HBA",
+        "price_low": 12, "price_mid": 25, "price_high": 45,
+        "weight_lbs": 1,
+        "notes": "Narrower buyer pool than Ethernet; bundle in lots and include full part number/port count.",
+    },
+    {
+        "match": ["sfp+", "sfp transceiver", "10g transceiver", "16g transceiver", "qsfp+", "40g transceiver"],
+        "category": "transceiver",
+        "label": "SFP+/QSFP+/FC Transceiver Lot",
+        "price_low": 5, "price_mid": 12, "price_high": 25,
+        "weight_lbs": 1,
+        "notes": "Single optics are low-dollar; lot by speed/vendor compatibility. Avoid mixed mystery lots without photos.",
     },
     {
         "match": ["mellanox switch", "sn2000", "sn2700", "sn2100"],
@@ -147,6 +196,22 @@ COMP_RATES: list[dict] = [
         "notes": "Consumer SATA SSD. Low dollar per unit — sell in bulk (5+ packs).",
     },
     {
+        "match": ["enterprise 200gb ssd", "200gb ssd", "200 gb ssd", "s3700 200gb", "s3610 200gb"],
+        "category": "ssd",
+        "label": "Enterprise 200GB SATA/SAS SSD",
+        "price_low": 8, "price_mid": 15, "price_high": 30,
+        "weight_lbs": 1,
+        "notes": "Low-capacity enterprise SSD. Sell in tested lots after sanitization; individual shipping eats margin.",
+    },
+    {
+        "match": ["m.2 nvme", "nvme m.2", "m2 nvme", "nvme drive", "nvme ssd"],
+        "category": "ssd",
+        "label": "M.2 NVMe SSD",
+        "price_low": 20, "price_mid": 45, "price_high": 90,
+        "weight_lbs": 1,
+        "notes": "Capacity/model-sensitive. Must sanitize and SMART-test; lot same capacities together.",
+    },
+    {
         "match": ["hgst sn200"],
         "category": "ssd",
         "label": "HGST SN200 (NVMe)",
@@ -163,12 +228,28 @@ COMP_RATES: list[dict] = [
         "notes": "Bulk economics: lots of 8 at $30/stick. Verify speed (2400/2666/2933).",
     },
     {
-        "match": ["ddr4 16gb ecc"],
+        "match": ["ddr4 16gb ecc", "16gb ddr4", "16gb server ram ddr4"],
         "category": "ram",
         "label": "DDR4 ECC RDIMM 16GB",
         "price_low": 12, "price_mid": 22, "price_high": 35,
         "weight_lbs": 1,
         "notes": "Bulk economics: lots of 16 at $18/stick.",
+    },
+    {
+        "match": ["ddr3 16gb ecc", "16gb ddr3", "16gb server ram", "16gb rdimm"],
+        "category": "ram",
+        "label": "16GB Server RAM Stick",
+        "price_low": 4, "price_mid": 8, "price_high": 15,
+        "weight_lbs": 1,
+        "notes": "Generation/speed matters. DDR3 is low-dollar; DDR4/DDR5 should use the more specific comp rows.",
+    },
+    {
+        "match": ["hp 4k monitor", "4k hp monitor", "z27", "z27s", "z27n", "elitedisplay 4k"],
+        "category": "monitor",
+        "label": "HP 4K Monitor",
+        "price_low": 60, "price_mid": 100, "price_high": 160,
+        "weight_lbs": 16,
+        "notes": "Local sale preferred. Include panel size, input ports, stand condition, and dead-pixel photo.",
     },
     {
         "match": ["smart-ups 1500", "apc 1500"],
@@ -226,6 +307,21 @@ def estimate(asset: dict, comp: dict) -> dict:
     }
 
 
+def render_comp_table() -> str:
+    """Return a deterministic Markdown table of supported comp-rate classes."""
+    lines = [
+        "| Category | Label | Low | Mid | High | Match tokens |",
+        "|---|---|---:|---:|---:|---|",
+    ]
+    for entry in COMP_RATES:
+        tokens = ", ".join(f"`{token}`" for token in entry["match"])
+        lines.append(
+            f"| {entry['category']} | {entry['label']} | "
+            f"${entry['price_low']:,} | ${entry['price_mid']:,} | ${entry['price_high']:,} | {tokens} |"
+        )
+    return "\n".join(lines)
+
+
 def render_markdown(rows: list[dict], top_n: int, unmatched: list[dict]) -> str:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     rows_sorted = sorted(rows, key=lambda r: r["price_mid"], reverse=True)
@@ -236,12 +332,12 @@ def render_markdown(rows: list[dict], top_n: int, unmatched: list[dict]) -> str:
     sum_all_mid = sum(r["price_mid"] for r in rows_sorted)
 
     lines: list[str] = []
-    lines.append("# SIAL Resale Inventory — Top 5 Highest-Value Homelab Items")
+    lines.append("# SIAL Resale Inventory Valuation")
     lines.append("")
-    lines.append(f"**Generated:** {now}  ")
-    lines.append(f"**Source:** `~/work/homelab/inventory.json`  ")
-    lines.append(f"**Linear issue:** [GRO-603](https://linear.app/growthwebdev/issue/GRO-603)  ")
-    lines.append(f"**Generator:** `sentinel-it-asset-logistics/ops/valuation.py`  ")
+    lines.append(f"**Generated:** {now}")
+    lines.append(f"**Source:** `~/work/homelab/inventory.json`")
+    lines.append(f"**Linear issue:** [GRO-603](https://linear.app/growthwebdev/issue/GRO-603)")
+    lines.append(f"**Generator:** `sentinel-it-asset-logistics/ops/valuation.py`")
     lines.append("")
     lines.append("> Valuation methodology: deterministic comp-rates table (see script header) joined to")
     lines.append("> decommissioned/standby assets from homelab inventory. No network calls; refresh")
@@ -253,7 +349,10 @@ def render_markdown(rows: list[dict], top_n: int, unmatched: list[dict]) -> str:
     lines.append("")
     lines.append(f"- **Top {top_n} total estimated value:** ${sum_top_mid:,} (range ${sum_top_low:,}–${sum_top_high:,})")
     lines.append(f"- **All resellable items (n={len(rows_sorted)}):** ${sum_all_mid:,} mid-case")
-    lines.append(f"- **Highest-value single item:** {top[0]['label']} (asset {top[0]['asset_id']}, ${top[0]['price_mid']:,})")
+    if top:
+        lines.append(f"- **Highest-value single item:** {top[0]['label']} (asset {top[0]['asset_id']}, ${top[0]['price_mid']:,})")
+    else:
+        lines.append("- **Highest-value single item:** none matched")
     if unmatched:
         lines.append(f"- **Unmatched items:** {len(unmatched)} (need comp-rate additions; see Appendix)")
     lines.append("")
@@ -343,7 +442,16 @@ def main(argv: list[str]) -> int:
         help="Output markdown path",
     )
     p.add_argument("--top", type=int, default=5, help="How many top items to feature (default: 5)")
+    p.add_argument(
+        "--list-comps",
+        action="store_true",
+        help="Print supported comp-rate classes and exit without reading inventory",
+    )
     args = p.parse_args(argv)
+
+    if args.list_comps:
+        print(render_comp_table())
+        return 0
 
     inv_path = Path(args.inventory)
     if not inv_path.exists():
