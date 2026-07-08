@@ -20,6 +20,7 @@ Project-specific reference research.
 ## Current notes
 
 - [Sentinel ITAD Operating Brief — Michael Input 2026-07-07](./sentinel-itad-operating-brief-2026-07-07.md) — Consolidated user-provided operating facts, positioning, capacity, inventory priorities, and explicit non-duplication rules for existing lead/outreach/recycler work.
+- [Sentinel ITAD Existing Content Map — 2026-07-07](./sentinel-itad-existing-content-map-2026-07-07.md) — Inventory of pre-existing SIAL/Sentinel ITAD docs, Google Drive source docs, lead/contact artifacts, and reuse rules to prevent duplicate work.
 
 ## Existing related artifacts outside this OKF folder
 

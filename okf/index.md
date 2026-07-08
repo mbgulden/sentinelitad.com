@@ -31,6 +31,7 @@ Spoke scaffold created 2026-06-19. Core business model and operational boundarie
 Current high-signal references:
 
 - [Research: Sentinel ITAD Operating Brief — Michael Input 2026-07-07](./research/sentinel-itad-operating-brief-2026-07-07.md)
+- [Research: Sentinel ITAD Existing Content Map — 2026-07-07](./research/sentinel-itad-existing-content-map-2026-07-07.md)
 - [Docs: Separation from Sovereign Sentinel](../docs/separation-from-sovereign-sentinel.md)
 - [Docs: SIAL Resale Inventory](../docs/sial-resale-inventory.md)
 - [Ops: Valuation Script](../ops/valuation.py)
