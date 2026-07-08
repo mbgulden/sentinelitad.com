@@ -32,8 +32,10 @@ intake decommissioned hardware
 
 | Path | Purpose |
 |---|---|
+| [docs/strategy/](docs/strategy/) | Business plan summaries, Google Drive/Gemini source maps, positioning. |
+| [docs/compliance/](docs/compliance/) | Sanitization, certificate, chain-of-custody, and compliance-readiness summaries. |
 | [docs/operations/](docs/operations/) | Pickup, transport, bin placement, intake/sort, subcontract loop, chain-of-custody workflows. |
-| [docs/outreach/](docs/outreach/) | MSP/client outreach kits. |
+| [docs/outreach/](docs/outreach/) | MSP/client outreach kits and deduped lead/contact views. |
 | [docs/partners/](docs/partners/) | Recycler/downstream partner research. |
 | [docs/resale/](docs/resale/) | Marketplace/eBay/listing/liquidation docs. |
 | [ops/](ops/) | Valuation, listing, shipping, and operational scripts. |

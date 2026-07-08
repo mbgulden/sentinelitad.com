@@ -30,6 +30,9 @@ Root: `/home/ubuntu/work/sentinel-it-asset-logistics`
 | `docs/sial-resale-inventory.md` | Resale inventory snapshot | Generated top-value resale inventory. Current snapshot includes Nvidia A10, HP Z4 G4, HP DL380 Gen10 barebone, Samsung 870 EVO. |
 | `docs/google-drive-extraction-todo.md` | Drive extraction checklist | Records that Google Docs/Gemini conversations exist and must be extracted/summarized carefully. |
 | `docs/workspace-index.md` | Canonical workspace map | Consolidation map showing where legacy `sentinel-itad/` docs/scripts now live in this repo. |
+| `docs/strategy/sentinel-itad-business-plan-summary.md` | Drive plan summary | Distills `Sentinel IT Asset Logistics: Plan` into canonical positioning, service tiers, workflow, and caveats. |
+| `docs/strategy/google-drive-gemini-source-map.md` | Drive/Gemini source map | Records Drive search, Gemini Takeout parse, high-signal source docs, and the missing-export caveat. |
+| `docs/compliance/data-sanitization-protocol-summary.md` | Sanitization requirements | Distills the Drive sanitization protocol into media handling, certificate, verification, mobile lab, and gap requirements. |
 | `docs/operations/` | Operations docs | Migrated pickup/intake/subcontract/bin-placement workflows from legacy `sentinel-itad/`. |
 | `docs/outreach/` | Outreach docs | Migrated MSP outreach kit. |
 | `docs/partners/` | Partner research | Migrated downstream/R2v3 recycler research. |
@@ -67,8 +70,8 @@ High-signal legacy absolute references:
 
 | Path | Role | Notes |
 |---|---|---|
-| `docs/msp_outreach_kit.md` | MSP feeder-mode outreach | Existing Treasure Valley MSP target list and outreach pitch. Do not recreate from scratch. |
-| `docs/subcontract_loop_workflow.md` | Operational workflow | Existing collection -> transport -> intake/sort -> harvest/resale/downstream destruction -> certificate delivery workflow. Baseline for process docs. |
+| `docs/msp_outreach_kit.md` | MSP feeder-mode outreach | Existing Treasure Valley MSP target list and outreach pitch. Migrated to `docs/outreach/msp_outreach_kit.md`. |
+| `docs/subcontract_loop_workflow.md` | Operational workflow | Existing collection -> transport -> intake/sort -> harvest/resale/downstream destruction -> certificate delivery workflow. Migrated to `docs/operations/subcontract_loop_workflow.md`. |
 | `docs/downstream_partners_research.md` | Recycler/downstream partner research | R2v3 / NAID-adjacent partner research near Meridian. Includes PC Recyclers of Idaho, Recycle Boise, Pacific E-Recycling, E Cyclers of Idaho, METech. |
 | `docs/sentinel_bin_placement_terms.md` | Bin placement terms | Terms for Sentinel Bin / feeder-mode placement. Review before offering bin drops. |
 | `docs/facebook_marketplace_listing_guide.md` | Listing workflow | Marketplace listing guidance. Use for throughput work. |
@@ -135,11 +138,11 @@ Important: these leads are currently AI-consulting-positioned. For SIAL, reuse t
 
 ## Content reconciliation priorities
 
-1. **Ingest/summarize the two primary Google Docs** into repo docs or OKF notes:
-   - `Sentinel IT Asset Logistics: Plan`
-   - `Enterprise ITAD Data Sanitization & Hardware Disposal Protocol`
-2. **Keep strategic reports summarized, not copied raw** because they are very large and mix ITAD with AI consulting, Asset Forge, psychology, and images.
-3. **Link the lead/contact net** from SIAL OKF to the AI consulting/research lead artifacts, then decide whether to create a SIAL-specific deduped lead view.
+1. **Primary Google Docs ingested into clean repo summaries**:
+   - `Sentinel IT Asset Logistics: Plan` -> `docs/strategy/sentinel-itad-business-plan-summary.md`
+   - `Enterprise ITAD Data Sanitization & Hardware Disposal Protocol` -> `docs/compliance/data-sanitization-protocol-summary.md`
+2. **Keep strategic reports summarized, not copied raw** because they are very large and mix ITAD with AI consulting, Asset Forge, psychology, and images. See `docs/strategy/google-drive-gemini-source-map.md` for current Drive/Gemini map.
+3. **Lead/contact net linked into SIAL** via `docs/outreach/sial-lead-contact-view.md`. Before new lead generation, verify/dedupe against the source artifacts listed there.
 4. **Extend, do not replace, `ops/valuation.py`** with Michael’s listed inventory classes: HP DL360 Gen9, Dell T430, Dell R710, HP 4K monitors, enterprise 200GB SSDs, 10G/16G fiber cards/transceivers.
 5. **Avoid overclaiming compliance** until sanitization tooling, serial logs, downstream certificates, and insurance are actually operational.
 6. **Push or PR `ned/GRO-603`** after review so GitHub reflects the local consolidated workspace.

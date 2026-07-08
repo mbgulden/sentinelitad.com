@@ -12,8 +12,10 @@ The older loose folder `/home/ubuntu/work/sentinel-itad` has now been copied int
 
 | Path | Purpose |
 |---|---|
+| `docs/strategy/` | Business plan summaries, Google Drive/Gemini source map, positioning, and source-of-truth notes. |
+| `docs/compliance/` | Data sanitization requirements, certificate fields, and compliance-readiness gap notes. |
 | `docs/operations/` | Pickup, transport, intake, bin placement, chain-of-custody, downstream workflow. |
-| `docs/outreach/` | MSP/client outreach kits and scripts. |
+| `docs/outreach/` | MSP/client outreach kits, scripts, and deduped lead/contact view. |
 | `docs/partners/` | Recycler, downstream, R2v3/NAID-adjacent partner research. |
 | `docs/resale/` | Listing, liquidation, eBay setup, Marketplace workflow. |
 | `docs/sial-resale-inventory.md` | Current generated resale inventory snapshot. |
@@ -52,9 +54,9 @@ Do **not** create a third Sentinel ITAD workspace. We have enough little piles a
 ## Still pending consolidation
 
 1. Summarize and ingest the two primary Google Drive docs:
-   - `Sentinel IT Asset Logistics: Plan`
-   - `Sentinel IT: ITAD Data Sanitization & Hardware Disposal Protocol`
-2. Build a SIAL-specific deduped lead/contact view from existing AI-consulting lead data.
+   - `Sentinel IT Asset Logistics: Plan` → done in `docs/strategy/sentinel-itad-business-plan-summary.md`
+   - `Sentinel IT: ITAD Data Sanitization & Hardware Disposal Protocol` → done in `docs/compliance/data-sanitization-protocol-summary.md`
+2. Build a SIAL-specific deduped lead/contact view from existing AI-consulting lead data → initial view done in `docs/outreach/sial-lead-contact-view.md`.
 3. Extend `ops/valuation.py` for Michael's current top inventory list.
 4. Configure drive-wiping tools/processes before making stronger compliance claims.
 5. Push/PR the `ned/GRO-603` consolidation branch so GitHub reflects the local canonical workspace.

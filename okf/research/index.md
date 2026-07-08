@@ -27,11 +27,15 @@ Project-specific reference research.
 These are now available in the canonical workspace; legacy paths remain listed in the content map for traceability:
 
 - `docs/workspace-index.md`
+- `docs/strategy/sentinel-itad-business-plan-summary.md`
+- `docs/strategy/google-drive-gemini-source-map.md`
+- `docs/compliance/data-sanitization-protocol-summary.md`
 - `docs/separation-from-sovereign-sentinel.md`
 - `docs/sial-resale-inventory.md`
 - `docs/operations/subcontract_loop_workflow.md`
 - `docs/operations/sentinel_bin_placement_terms.md`
 - `docs/outreach/msp_outreach_kit.md`
+- `docs/outreach/sial-lead-contact-view.md`
 - `docs/partners/downstream_partners_research.md`
 - `docs/resale/facebook_marketplace_listing_guide.md`
 - `docs/resale/dl380_liquidation_kit.md`
