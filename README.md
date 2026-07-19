@@ -12,7 +12,7 @@ This repository is the canonical workspace for Sentinel ITAD/SIAL:
 /home/ubuntu/work/sentinel-it-asset-logistics
 ```
 
-Older material from the loose non-git folder `/home/ubuntu/work/sentinel-itad` has been copied into this repo under structured folders. Treat `sentinel-itad/` as legacy source material only; future edits should happen here.
+Older material from the loose non-git folder `/home/ubuntu/work/sentinel-itad` and the temporary `sentinel-itad/` payload that was copied into `/home/ubuntu/work/SovereignSentinel` has been copied into this repo under structured folders. Treat both legacy locations as source material only; future edits should happen here.
 
 See [docs/workspace-index.md](docs/workspace-index.md) for the full consolidation map.
 

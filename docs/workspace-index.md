@@ -1,12 +1,12 @@
 # Sentinel IT Asset Logistics — Workspace Index
 
-**Last updated:** 2026-07-08
+**Last updated:** 2026-07-10
 **Canonical workspace:** `/home/ubuntu/work/sentinel-it-asset-logistics`
 **GitHub repo:** `mbgulden/sentinel-it-asset-logistics`
 
 This repository is the canonical home for Sentinel IT Asset Disposal / Sentinel IT Asset Logistics business operations, resale tooling, ITAD workflow docs, partner research, and OKF notes.
 
-The older loose folder `/home/ubuntu/work/sentinel-itad` has now been copied into this canonical repo. Treat that old folder as **legacy source material**, not the project source of truth.
+The older loose folder `/home/ubuntu/work/sentinel-itad` and the temporary `sentinel-itad/` payload copied into `/home/ubuntu/work/SovereignSentinel` have now been copied into this canonical repo. Treat those old locations as **legacy source material**, not the project source of truth.
 
 ## Directory map
 
@@ -42,12 +42,12 @@ The older loose folder `/home/ubuntu/work/sentinel-itad` has now been copied int
 
 | Legacy path | Reason |
 |---|---|
-| `/home/ubuntu/work/sentinel-itad/.env` | Sensitive local credentials/config. Never commit. Recreate from documented setup if needed. |
+| `/home/ubuntu/work/sentinel-itad/.env` and `SovereignSentinel/sentinel-itad/.env` | Sensitive local credentials/config. Never commit. Recreate from documented setup if needed. |
 | `/home/ubuntu/work/sentinel-itad/ops/__pycache__/` | Generated Python bytecode. |
 
 ## Source-of-truth rule
 
-Future work should modify files in this canonical repo. If the old `/home/ubuntu/work/sentinel-itad` folder contains a newer edit, first copy or merge that content into this repo, then continue here.
+Future work should modify files in this canonical repo. If the old `/home/ubuntu/work/sentinel-itad` folder or `SovereignSentinel/sentinel-itad/` contains a newer edit, first copy or merge that content into this repo, then continue here.
 
 Do **not** create a third Sentinel ITAD workspace. We have enough little piles already.
 
