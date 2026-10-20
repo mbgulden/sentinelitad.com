@@ -18,10 +18,13 @@ The older loose folder `/home/ubuntu/work/sentinel-itad` and the temporary `sent
 | `docs/outreach/` | MSP/client outreach kits, scripts, and deduped lead/contact view. |
 | `docs/partners/` | Recycler, downstream, R2v3/NAID-adjacent partner research. |
 | `docs/resale/` | Listing, liquidation, eBay setup, Marketplace workflow. |
+| `docs/resale/sentinel_first_item_ebay_listing_packet.md` | Publish-ready eBay listing packet for first resale item `GPU-007` (Nvidia A10 24GB), GRO-4135. |
+| `docs/resale/sentinel_3_item_resale_sprint_tracker.md` | 3-item resale sprint tracker with channel revenue math, GRO-4136. |
 | `docs/sial-resale-inventory.md` | Current generated resale inventory snapshot. |
 | `docs/separation-from-sovereign-sentinel.md` | Boundary between SIAL and Sovereign Sentinel homelab/inventory tooling. |
 | `docs/google-drive-extraction-todo.md` | Remaining Google Drive/Gemini source extraction checklist. |
 | `ops/` | Scripts for valuation, listing automation, shipping, and future ITAD operations. |
+| `ops/verify_listing_packet.py` | Ad-hoc verifier for the GRO-4135 listing packet (fields, citations, revenue math, assumption test). |
 | `okf/` | OKF project bundle: indexes, audits, research notes. |
 
 ## Migrated from `/home/ubuntu/work/sentinel-itad`
