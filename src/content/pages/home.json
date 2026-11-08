@@ -6,7 +6,7 @@
   "hero": {
     "eyebrow": "Meridian, Idaho \u00b7 Serving the Treasure Valley",
     "title": "Secure IT asset disposal and logistics for teams that cannot afford loose ends.",
-    "body": "Sentinel helps MSPs, offices, and compliance-conscious businesses clear retired servers, workstations, networking gear, and storage media with local pickup, documented intake, value recovery, and responsible downstream recycling.",
+    "body": "Sentinel helps MSPs, offices, and compliance-conscious businesses clear retired servers, workstations, networking gear, and storage media with local pickup, documented intake, value recovery, and responsible downstream e-waste recycling.",
     "image": "/assets/sentinel_hero.jpg",
     "imageAlt": "Secure IT asset recovery console beside enterprise server equipment",
     "ctas": [
@@ -38,7 +38,7 @@
     },
     {
       "title": "Data-bearing media handling",
-      "body": "Drives and removable storage are separated, logged where required, and routed for wipe, destruction, return, or downstream partner processing."
+      "body": "Drives and removable storage are separated, logged where required, and routed for wipe, data destruction, return, or downstream partner processing."
     },
     {
       "title": "Value recovery",
