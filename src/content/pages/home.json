@@ -4,7 +4,7 @@
   "slug": "/",
   "navLabel": "Home",
   "hero": {
-    "eyebrow": "Meridian, Idaho · Serving the Treasure Valley",
+    "eyebrow": "Meridian, Idaho \u00b7 Serving the Treasure Valley",
     "title": "Secure IT asset disposal and logistics for teams that need every loose end tied up.",
     "body": "Sentinel helps MSPs, offices, and compliance-conscious businesses clear retired servers, workstations, networking gear, and storage media with local pickup, documented intake, value recovery, and responsible downstream recycling.",
     "image": "/assets/sentinel_hero.jpg",
@@ -56,7 +56,7 @@
     },
     {
       "title": "Documented compliance",
-      "body": "Insured — general liability coverage in place. Pickup receipts and documented custody provided on every job. Data destruction documented on every job with a wipe/destruction certificate."
+      "body": "Insured \u2014 general liability coverage in place. Pickup receipts and documented custody provided on every job. Data destruction documented on every job with a wipe/destruction certificate."
     },
     {
       "title": "Security-first language",
@@ -81,6 +81,59 @@
       "body": "You receive the appropriate record: pickup receipt, asset/media log, sanitization/destruction evidence, or downstream partner documentation."
     }
   ],
+  "acceptedMaterial": {
+    "eyebrow": "Accepted material",
+    "goodFits": {
+      "title": "Good fits",
+      "items": [
+        "Rack/tower servers and enterprise storage",
+        "Workstations, desktops, thin clients, monitors",
+        "Switches, firewalls, routers, access points",
+        "RAM, CPUs, SSDs, NVMe, NICs, HBAs, GPUs",
+        "UPS units with intact, non-leaking batteries"
+      ]
+    },
+    "restricted": {
+      "title": "Restricted",
+      "note": "Talk to us first",
+      "items": [
+        "CRT monitors or televisions",
+        "Swollen/leaking batteries or hazardous chemicals",
+        "Medical devices with patient data still present",
+        "Classified/government media requiring special handling"
+      ]
+    }
+  },
+  "whoBehind": {
+    "eyebrow": "Who's behind Sentinel",
+    "title": "Owner-operator. You talk to the person doing the work.",
+    "body": "Sentinel is run by Michael Gulden, a 13-year IT professional with a long interest in reusing and repurposing retired hardware and in safely refurbishing or disposing of computers and lithium batteries. Based in Meridian, Idaho, the business focuses on secure, accountable pickup and disposition for organizations that need every loose end tied up on their retired hardware. Past work has included participation in government liquidation auctions and helping give retired hardware a second life in the local Meridian market. The operating model is relationship-based: most jobs come from repeat clients and referrals, because the goal is predictable pickup and documented disposition. Relationships over volume. For data-bearing media, Sentinel separates, accounts for, and routes each drive or device intentionally. Every job is documented, and you receive a certificate of data wipe or destruction for your records."
+  },
+  "recentWork": {
+    "eyebrow": "Recent work and pickup areas",
+    "items": [
+      {
+        "title": "Government liquidation auctions",
+        "body": "Sourcing retired enterprise hardware before it hits overcompetitive public markets"
+      },
+      {
+        "title": "Local Meridian market",
+        "body": "Helping retired hardware find a second life with hobbyists, homelab builders, and small offices"
+      },
+      {
+        "title": "Long-distance pickup",
+        "body": "Confirmed case-by-case when auction economics justify travel (e.g. previous pickups in Laredo, TX and Nebraska)"
+      }
+    ],
+    "coverage": {
+      "title": "Coverage",
+      "items": [
+        "Treasure Valley (Meridian, Boise, Nampa, Eagle) \u2014 primary service area",
+        "Hawaii \u2014 pickup coordination for established contacts",
+        "Long-distance \u2014 discussed case-by-case; travel confirmed when economics justify"
+      ]
+    }
+  },
   "primaryCta": {
     "eyebrow": "Lead capture",
     "title": "Tell us what needs to disappear responsibly.",
