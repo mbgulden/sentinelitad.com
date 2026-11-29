@@ -1,11 +1,11 @@
 {
   "title": "Sentinel ITAD | Secure IT Asset Disposal and Logistics in Meridian & Boise",
-  "description": "Sentinel ITAD helps Treasure Valley businesses clear retired servers, workstations, networking gear, and data-bearing media with secure local pickup, chain-of-custody intake, value recovery, and responsible downstream recycling.",
+  "description": "Secure IT asset disposal and logistics in Meridian & Boise: local pickup, chain-of-custody intake, and responsible recycling of retired IT equipment.",
   "slug": "/",
   "navLabel": "Home",
   "hero": {
-    "eyebrow": "Meridian, Idaho \u00b7 Serving the Treasure Valley",
-    "title": "Secure IT asset disposal and logistics for teams that cannot afford loose ends.",
+    "eyebrow": "Meridian, Idaho · Serving the Treasure Valley",
+    "title": "Secure IT asset disposal and logistics for teams that need every loose end tied up.",
     "body": "Sentinel helps MSPs, offices, and compliance-conscious businesses clear retired servers, workstations, networking gear, and storage media with local pickup, documented intake, value recovery, and responsible downstream recycling.",
     "image": "/assets/sentinel_hero.jpg",
     "imageAlt": "Secure IT asset recovery console beside enterprise server equipment",
@@ -20,77 +20,177 @@
         "href": "tel:+180****1125",
         "variant": "secondary"
       }
-    ]
+    ],
+    "bullets": [
+      "Local Meridian operator",
+      "Chain-of-custody intake available",
+      "Data-bearing media handled separately",
+      "Reusable gear recovered before recycling"
+    ],
+    "caption": "Security-first pickup and disposition for retired business technology."
   },
   "warning": {
-    "strong": "No magic certificates.",
+    "strong": "Real documentation.",
     "body": "We document what actually happened: pickup, intake, serial/media handling, sanitization or downstream routing, and exceptions. Trust signals beat theater."
   },
-  "cards": [
-    {
-      "title": "IT asset pickup",
-      "body": "Local removal for retired servers, workstations, desktops, networking gear, storage arrays, cables, rails, and related business hardware."
+  "cards": {
+    "eyebrow": "What we handle",
+    "title": "Asset recovery, done professionally.",
+    "body": "Useful equipment gets a second life. Data-bearing media gets controlled handling. End-of-life material goes to appropriate downstream channels.",
+    "items": [
+      {
+        "title": "IT asset pickup",
+        "body": "Local removal for retired servers, workstations, desktops, networking gear, storage arrays, cables, rails, and related business hardware."
+      },
+      {
+        "title": "MSP feeder bins",
+        "body": "For recurring MSP clutter: a controlled collection point for client refresh leftovers, with scheduled pickup when the bin fills.",
+        "href": "/msp-feeder-bin"
+      },
+      {
+        "title": "Data-bearing media handling",
+        "body": "Drives and removable storage are separated, logged where required, and routed for wipe, destruction, return, or downstream partner processing."
+      },
+      {
+        "title": "Value recovery",
+        "body": "Servers, RAM, CPUs, NICs, SSDs, monitors, and workstations are tested for reuse or resale when practical instead of being blindly scrapped.",
+        "href": "/we-buy-used-it-equipment"
+      }
+    ]
+  },
+  "trustItems": {
+    "eyebrow": "Why teams trust Sentinel",
+    "title": "Small, local, security-first.",
+    "items": [
+      {
+        "title": "Local accountability",
+        "body": "Based in Meridian, operated by Sentinel IT Asset Disposal and Logistics."
+      },
+      {
+        "title": "Documented custody",
+        "body": "Pickup records, ticket IDs, serial/media notes, and disposition records where the job requires them."
+      },
+      {
+        "title": "Documented compliance",
+        "body": "Insured — general liability coverage in place. Pickup receipts and documented custody provided on every job. Data destruction documented on every job with a wipe/destruction certificate."
+      },
+      {
+        "title": "Security-first language",
+        "body": "The core offer is liability reduction and responsible disposition, with care for your retired assets."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Simple operating flow",
+    "title": "From retired hardware to clean disposition.",
+    "items": [
+      {
+        "title": "Scope",
+        "body": "You tell us what you have: counts, asset classes, media sensitivity, stairs/loading constraints, and timing."
+      },
+      {
+        "title": "Pickup",
+        "body": "We schedule local pickup or bin placement and record the custody handoff for sensitive jobs.",
+        "href": "/how-pickup-works"
+      },
+      {
+        "title": "Intake",
+        "body": "Assets are sorted into reuse, resale, part-out, internal-use, data-media, and downstream recycling paths."
+      },
+      {
+        "title": "Disposition",
+        "body": "You receive the appropriate record: pickup receipt, asset/media log, sanitization/destruction evidence, or downstream partner documentation."
+      }
+    ]
+  },
+  "acceptedMaterial": {
+    "eyebrow": "Accepted material",
+    "goodFits": {
+      "title": "Good fits",
+      "items": [
+        "Rack/tower servers and enterprise storage",
+        "Workstations, desktops, thin clients, monitors",
+        "Switches, firewalls, routers, access points",
+        "RAM, CPUs, SSDs, NVMe, NICs, HBAs, GPUs",
+        "UPS units with intact, non-leaking batteries"
+      ]
     },
-    {
-      "title": "MSP feeder bins",
-      "body": "For recurring MSP clutter: a controlled collection point for client refresh leftovers, with scheduled pickup when the bin fills.",
-      "href": "/msp-feeder-bin"
-    },
-    {
-      "title": "Data-bearing media handling",
-      "body": "Drives and removable storage are separated, logged where required, and routed for wipe, destruction, return, or downstream partner processing."
-    },
-    {
-      "title": "Value recovery",
-      "body": "Servers, RAM, CPUs, NICs, SSDs, monitors, and workstations are tested for reuse or resale when practical instead of being blindly scrapped."
+    "restricted": {
+      "title": "Restricted",
+      "note": "Talk to us first",
+      "items": [
+        "CRT monitors or televisions",
+        "Swollen/leaking batteries or hazardous chemicals",
+        "Medical devices with patient data still present",
+        "Classified/government media requiring special handling"
+      ]
     }
-  ],
-  "trustItems": [
-    {
-      "title": "Local accountability",
-      "body": "Based in Meridian, operated by Sentinel IT Asset Disposal and Logistics."
-    },
-    {
-      "title": "Documented custody",
-      "body": "Pickup records, ticket IDs, serial/media notes, and disposition records where the job requires them."
-    },
-    {
-      "title": "Honest compliance posture",
-      "body": "Insured — general liability coverage in place. Pickup receipts and documented custody provided on every job. Data destruction documented on every job with a wipe/destruction certificate."
-    },
-    {
-      "title": "Security-first language",
-      "body": "The core offer is liability reduction and responsible disposition, not junk hauling."
+  },
+  "whoBehind": {
+    "eyebrow": "Who's behind Sentinel",
+    "title": "Owner-operator. You talk to the person doing the work.",
+    "body": "Sentinel is run by Michael Gulden, a 13-year IT professional with a long interest in reusing and repurposing retired hardware and in safely refurbishing or disposing of computers and lithium batteries. Based in Meridian, Idaho, the business focuses on secure, accountable pickup and disposition for organizations that need every loose end tied up on their retired hardware. Past work has included participation in government liquidation auctions and helping give retired hardware a second life in the local Meridian market. The operating model is relationship-based: most jobs come from repeat clients and referrals, because the goal is predictable pickup and documented disposition. Relationships over volume. For data-bearing media, Sentinel separates, accounts for, and routes each drive or device intentionally. Every job is documented, and you receive a certificate of data wipe or destruction for your records."
+  },
+  "recentWork": {
+    "eyebrow": "Recent work and pickup areas",
+    "items": [
+      {
+        "title": "Government liquidation auctions",
+        "body": "Sourcing retired enterprise hardware before it hits overcompetitive public markets"
+      },
+      {
+        "title": "Local Meridian market",
+        "body": "Helping retired hardware find a second life with hobbyists, homelab builders, and small offices"
+      },
+      {
+        "title": "Long-distance pickup",
+        "body": "Confirmed case-by-case when auction economics justify travel (e.g. previous pickups in Laredo, TX and Nebraska)"
+      }
+    ],
+    "coverage": {
+      "title": "Coverage",
+      "items": [
+        "Treasure Valley (Meridian, Boise, Nampa, Eagle) — primary service area",
+        "Hawaii — pickup coordination for established contacts",
+        "Long-distance — discussed case-by-case; travel confirmed when economics justify"
+      ]
     }
-  ],
-  "steps": [
-    {
-      "title": "Scope",
-      "body": "You tell us what you have: counts, asset classes, media sensitivity, stairs/loading constraints, and timing."
-    },
-    {
-      "title": "Pickup",
-      "body": "We schedule local pickup or bin placement and record the custody handoff for sensitive jobs."
-    },
-    {
-      "title": "Intake",
-      "body": "Assets are sorted into reuse, resale, part-out, internal-use, data-media, and downstream recycling paths."
-    },
-    {
-      "title": "Disposition",
-      "body": "You receive the appropriate record: pickup receipt, asset/media log, sanitization/destruction evidence, or downstream partner documentation."
-    }
-  ],
+  },
   "primaryCta": {
     "eyebrow": "Lead capture",
     "title": "Tell us what needs to disappear responsibly.",
-    "body": "Include rough counts, whether storage media is involved, and your pickup location.",
-    "ctas": [
+    "body": "For now, the fastest route is a direct request. Include rough counts, whether storage media is involved, and your pickup location.",
+    "contacts": [
       {
-        "label": "Email team@sentinelitad.com",
-        "href": "mailto:team@sentinelitad.com",
-        "variant": "primary"
+        "label": "808-498-1125",
+        "href": "tel:+180****1125"
+      },
+      {
+        "label": "team@sentinelitad.com",
+        "href": "mailto:team@sentinelitad.com"
       }
-    ]
+    ],
+    "form": true,
+    "formType": "pickup",
+    "formFields": {
+      "name": "Name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "select": {
+        "label": "What do you have?",
+        "options": [
+          "One-time pickup",
+          "Recurring MSP bin / pickup route",
+          "Office or server-room decommissioning",
+          "Data-bearing media question"
+        ]
+      },
+      "textarea": {
+        "label": "Project details",
+        "rows": 5
+      },
+      "submit": "Send request"
+    }
   }
 }
