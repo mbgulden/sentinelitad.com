@@ -1,0 +1,44 @@
+# Sentinel ITAD — Site Index (llms.txt)
+#
+# Machine-readable index of the public content pages at https://sentinelitad.com/
+# Each entry lists the canonical URL, the page title, the source file in the
+# staging tree (public/<slug>.html), and a one-line description drawn from the
+# page's own head/hero copy. This file indexes 13 content pages (all .html
+# except 404.html). Deploy to https://sentinelitad.com/llms.txt is gated on
+# Michael's Cloudflare token (bench item SEN-7); this file is staged only.
+
+## index.html — https://sentinelitad.com/
+- [Sentinel ITAD | Secure IT Asset Disposal and Logistics in Meridian & Boise](https://sentinelitad.com/) — Secure IT asset disposal and logistics for Treasure Valley businesses: local pickup of retired servers, workstations, networking gear, and data-bearing media, with chain-of-custody intake, value recovery, and responsible downstream recycling.
+
+## faq.html — https://sentinelitad.com/faq
+- [Frequently Asked Questions | Sentinel ITAD](https://sentinelitad.com/faq) — Straight answers to the questions businesses ask before handing over retired equipment: data destruction, chain of custody, certificates, pricing, service area, and pickup scheduling.
+
+## how-pickup-works.html — https://sentinelitad.com/how-pickup-works
+- [How Pickup Works | Sentinel ITAD](https://sentinelitad.com/how-pickup-works) — How Sentinel ITAD documents pickup, intake, data-bearing media handling, disposition, and downstream routing for retired business technology.
+
+## msp-feeder-bin.html — https://sentinelitad.com/msp-feeder-bin
+- [MSP Feeder Bins | Sentinel ITAD Treasure Valley](https://sentinelitad.com/msp-feeder-bin) — Recurring MSP e-waste and retired IT hardware pickup in Meridian, Boise, Nampa, Eagle, and the Treasure Valley.
+
+## pricing.html — https://sentinelitad.com/pricing
+- [Pricing | Sentinel ITAD](https://sentinelitad.com/pricing) — Pickup pricing for Sentinel ITAD: free pickup for 10+ computers or laptops or any server or networking load, $75 flat for smaller loads (waived with buyback value), $50 trip fee beyond Ada and Canyon counties, and CRTs $25 each with a qualifying load.
+
+## privacy.html — https://sentinelitad.com/privacy
+- [Privacy | Sentinel ITAD](https://sentinelitad.com/privacy) — Sentinel ITAD privacy notice for pickup requests and website contact forms.
+
+## request-pickup.html — https://sentinelitad.com/request-pickup
+- [Request a Pickup | Sentinel ITAD](https://sentinelitad.com/request-pickup) — List your equipment and request a secure IT asset pickup in Meridian, Boise, Nampa, Eagle, and the Treasure Valley.
+
+## terms.html — https://sentinelitad.com/terms
+- [Terms | Sentinel ITAD](https://sentinelitad.com/terms) — Sentinel ITAD website and service terms.
+
+## thanks.html — https://sentinelitad.com/thanks
+- [Thanks | Sentinel ITAD](https://sentinelitad.com/thanks) — Confirmation page shown after a pickup request or website contact form is submitted.
+
+## we-buy-retired-it-assets.html — https://sentinelitad.com/we-buy-retired-it-assets
+- [We Buy Retired IT Assets | Office Decommissioning | Treasure Valley | Sentinel ITAD](https://sentinelitad.com/we-buy-retired-it-assets) — Retiring a server room or office? Sentinel ITAD buys the valuable retired IT assets and responsibly handles the rest — one local vendor for the whole decommission in the Treasure Valley.
+
+## we-buy-server-ram.html — https://sentinelitad.com/we-buy-server-ram
+- [We Buy Server RAM — DDR3 / DDR4 / DDR5 ECC | Boise, ID | Sentinel ITAD](https://sentinelitad.com/we-buy-server-ram) — Sentinel ITAD buys server RAM in the Treasure Valley: DDR3, DDR4, and DDR5 ECC RDIMM and LRDIMM in any quantity. Tested in-house, fair prices, local pickup, paid fast.
+
+## we-buy-used-it-equipment.html — https://sentinelitad.com/we-buy-used-it-equipment
+- [We Buy Used IT Equipment in Boise & Meridian | Sentinel ITAD](https://sentinelitad.com/we-buy-used-it-equipment) — Sentinel ITAD buys used servers, workstations, desktops, laptops, networking gear, and components from Treasure Valley businesses. Fast offers, local pickup, paid on the spot.
