@@ -1,0 +1,8 @@
+# Cloudflare Pages static redirects
+# Fix 6 (SEN-SEO2): www is the canonical host. The bare host 301-redirects
+# to www per-path so every page and asset resolves on www.
+#
+# Single splat rule: any path on the bare host maps to the same path on www.
+# `/` and `/pricing` both land on their www counterparts; assets under
+# /assets/... follow the same rule (path preserved verbatim).
+/ /:splat 301
