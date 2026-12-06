@@ -55,6 +55,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://sentinelitad.com/pickup.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://sentinelitad.com/request-pickup.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
