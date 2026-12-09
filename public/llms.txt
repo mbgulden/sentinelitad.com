@@ -3,7 +3,7 @@
 # Machine-readable index of the public content pages at https://sentinelitad.com/
 # Each entry lists the canonical URL, the page title, the source file in the
 # staging tree (public/<slug>.html), and a one-line description drawn from the
-# page's own head/hero copy. This file indexes 13 content pages (all .html
+# page's own head/hero copy. This file indexes 14 content pages (all .html
 # except 404.html). Deploy to https://sentinelitad.com/llms.txt is gated on
 # Michael's Cloudflare token (bench item SEN-7); this file is staged only.
 
@@ -30,6 +30,9 @@
 
 ## terms.html — https://sentinelitad.com/terms
 - [Terms | Sentinel ITAD](https://sentinelitad.com/terms) — Sentinel ITAD website and service terms.
+
+## trailer-program.html — https://sentinelitad.com/trailer-program
+- [Locked Trailer Program | Sentinel ITAD](https://sentinelitad.com/trailer-program) — Sentinel's locked trailer program: a $150 flat fee covers drop-off, a 7-day window, and haul-away inside Ada and Canyon counties, with a $7.50 per-unit credit that zeroes the fee at 20 units.
 
 ## thanks.html — https://sentinelitad.com/thanks
 - [Thanks | Sentinel ITAD](https://sentinelitad.com/thanks) — Confirmation page shown after a pickup request or website contact form is submitted.
