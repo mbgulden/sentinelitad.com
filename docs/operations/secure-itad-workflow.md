@@ -63,7 +63,6 @@ Commercial tooling to evaluate before stronger public claims:
    - Asset/media log.
    - Certificate/report from real evidence.
    - Downstream partner documentation where applicable.
-   - Insurance certificate/additional insured documents when requested/approved.
 
 ## Certificate/report fields
 

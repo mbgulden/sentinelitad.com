@@ -36,7 +36,7 @@ When changing visual style, update **all four**: CSS, tokens, module docs, and r
 - Short name: **Sentinel ITAD**
 - Voice: local, security-first, sober, competent
 - Avoid: junk-hauler language, exaggerated certification claims, giant-enterprise cosplay
-- Trust frame: documented intake, media awareness, insured, partner-routed where needed, no magic certificates
+- Trust frame: documented intake, media awareness, documented custody, partner-routed where needed, no magic certificates
 
 ## Theme tokens
 
@@ -103,7 +103,6 @@ Safe public language:
 - “Secure local IT asset disposal and logistics.”
 - “Documented intake available for sensitive pickups.”
 - “Data-bearing media is handled separately.”
-- “Certificates and additional insured documentation are available for approved jobs.”
 - “Certified downstream routing is available when required.”
 
 Avoid unless evidence exists:
