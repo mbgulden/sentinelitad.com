@@ -489,7 +489,6 @@ tiers in `sales-kit/service-menu.md` stay out of the console until signed off. S
 | `trip_fee` | object | amount, applies, note |
 | `crt_rule` | object | amount, unit, condition, note |
 | `battery_rule` | object | ups_and_lead_acid, loose_lithium |
-| `insured` | string | The insurance line |
 
 Seed — actual content:
 
@@ -530,8 +529,7 @@ Seed — actual content:
   "battery_rule": {
     "ups_and_lead_acid": "UPS and lead-acid batteries accepted with loads at the standard pickup fee",
     "loose_lithium": "Loose lithium batteries declined"
-  },
-  "insured": "General liability coverage in place; a pickup receipt and documented custody on every job."
+  }
 }
 ```
 
@@ -558,7 +556,7 @@ build step, no CDN. Sections in this order (single column, scroll):
    button per stop, plus a "whole route" directions link.
 4. **Assets** — `assets.json` as a list; tap opens inline (phone) or the print/share sheet (print).
 5. **Pricing** — `pricing.json` rendered as a clean card: service area, pickup fees, trip fee, CRT,
-   batteries, insurance. This is the operator's quick reference on a call.
+   batteries, documented custody. This is the operator's quick reference on a call.
 6. **Tools** — `links.json` groups as a grouped list of one-tap links.
 7. **Log a visit** — the visit-log form (section 4). In v1 it renders with a "setup pending" state
    because the backend arrives in task G; the form is present and the fields are final, but a

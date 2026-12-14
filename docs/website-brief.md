@@ -34,7 +34,7 @@ Tone: small, exclusive, security-first, sober, direct. Not cute. Not “we love 
 - Sentinel-domain email: `team@sentinelitad.com`.
 - Logo / mark / brand color decision.
 - Business address policy: public city-only vs mailing address vs registered office.
-- Insurance status confirmed: insured; certificates and additional insured documents available. Still need exact policy-type/limit wording before public specifics.
+- Insurance status: no coverage claim in public copy (held 2026-12-14; policy cancelled 2026-11-14). Revisit only with a bound policy and approved wording.
 - Data-sanitization tooling decision and sample wipe log/certificate.
 - Downstream partner certificate/evidence and approved public wording.
 - Photos: Michael, vehicle/trailer/bin, hardware intake area, example gear, labeled media bins.

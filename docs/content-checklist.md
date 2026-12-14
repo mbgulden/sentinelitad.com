@@ -15,7 +15,7 @@ For the current gathered facts, safe/unsafe copy rules, audience map, and source
 
 ## Proof and trust
 
-- [x] Insurance status: insured; certificates and additional insured documents available. Still need exact approved public coverage wording if naming policy types/limits.
+- [ ] Insurance status: no coverage claim in public copy (held 2026-12-14; policy cancelled 2026-11-14). Revisit only with a bound policy and approved wording.
 - [ ] Downstream recycler partner names, certifications, certificate copies, and allowed public wording.
 - [x] Sample printable pickup / chain-of-custody receipt in `docs/templates/printable-pickup-receipt.html`.
 - [x] Sample asset/media intake log in `docs/templates/sample-asset-media-log.csv`.

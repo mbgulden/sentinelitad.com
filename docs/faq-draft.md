@@ -54,9 +54,9 @@ The package matches the job. A pickup receipt covers client, location, job ID, m
 
 Yes. Media can be returned to you in addition to being wiped, destroyed, or routed through a certified downstream partner. Tell us your preferred disposition path at scoping, and each drive or device is accounted for and routed that way.
 
-**Q14. Are you insured, and what happens if a drive fails a wipe?**
+**Q14. What happens if a drive fails a wipe?**
 
-Sentinel carries general liability coverage, and every job includes a pickup receipt and documented custody. Media that fails a wipe follows a documented exception path: the failure is recorded, the method is logged, and the drive is tracked to a final, documented disposition.
+Every job includes a pickup receipt and documented custody. Media that fails a wipe follows a documented exception path: the failure is recorded, the method is logged, and the drive is tracked to a final, documented disposition.
 
 **Q15. What happens to equipment that gets resold?**
 
