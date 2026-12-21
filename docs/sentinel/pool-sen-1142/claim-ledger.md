@@ -1,7 +1,7 @@
 # Claim Ledger: POOL-SEN-1142
 
 Manifest: mf-6ce81595eb93bb53ca255fe2
-Draft: draft.md (927 words at last count; word count re-measured in report.md)
+Draft: draft.md (925 words at last count; word count re-measured in report.md)
 Rule: every factual claim in draft.md maps to an approved fact ID or a discovery-ledger entry. Uncited claims fail.
 
 ## Claim rows

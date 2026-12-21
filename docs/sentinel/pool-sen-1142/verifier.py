@@ -6,8 +6,7 @@ Exit codes:
   1 = rule violation on well-formed input
   2 = malformed input / missing required file or field
 
-Scope: draft.md and report.md only. The ledgers are expected to name prohibited
-facts (insurance, NIST, wipe, trailer), so they are not scanned for banned claims.
+Scope: draft.md only for banned claims. report.md necessarily names prohibited facts (insurance, NIST, wipe, trailer) in its prohibition review, so it is not scanned for banned claims; report.md is checked for Status and the measured word count.
 """
 import hashlib
 import pathlib
@@ -84,7 +83,7 @@ def main():
     print(f"draft_words {words} (band 900-1300)")
     print(f"manifest echo {MANIFEST}")
     print(f"sha256 draft.md {hashlib.sha256(draft.encode()).hexdigest()}")
-    print(f"banned claims scanned in draft.md and report.md only: 0 hits")
+    print(f"banned claims scanned in draft.md only: 0 hits")
     print(f"verifier exit 0")
 
 
