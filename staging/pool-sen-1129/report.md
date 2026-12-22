@@ -65,13 +65,21 @@ Runtime Cap: 7200s (120 minutes)
 **HTML File:** public/staging/pool-sen-1129/index.html (122 lines)
 
 ## PR / Blocker Status
-*To be filled after PR attempt.*
+**PR:** https://github.com/mbgulden/sentinelitad.com/pull/47  
+**Status:** OPEN  
+**Base:** ned/initial-website  
+**Head:** ned/pool-sen-1129-insurance-agency-staging-preview
 
 ## KPI Baseline
 *To be read or marked NOT MEASURED with source.*
 
 ## Verifier Output
-*To be filled after verification run.*
+```
+$ test -s /home/ubuntu/work/pool-sen-1129-finish/report.md && grep -q "^Status: COMPLETE" /home/ubuntu/work/pool-sen-1129-finish/report.md && grep -qi "preview" /home/ubuntu/work/pool-sen-1129-finish/report.md && grep -qi "claim ledger" /home/ubuntu/work/pool-sen-1129-finish/report.md && ! grep -qiE "drives are wiped|wipe, destroy|data destruction services|fully insured|SOC 2 certified|ISO 27001 certified|PCI compliant" /home/ubuntu/work/pool-sen-1129-finish/draft.md && echo "VERIFIER PASS (exit 0)"
+VERIFIER PASS (exit 0)
+```
 
 ## Next Steps
-*To be filled based on completion status.*
+- Muse final-draft review for consumer acceptance
+- No live publish without approval
+- Staging preview ready for ship path integration
