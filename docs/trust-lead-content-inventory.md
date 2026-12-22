@@ -22,7 +22,7 @@
 | Capacity | Minivan + Tesla Model Y with 4x6 trailer; roughly 1 rack / 1,500 lb practical tow; garage-scale intake/storage | Internal scoping guidance; avoid overpromising bulk capacity |
 | Current resale route | Facebook Marketplace/direct; wants eBay/homelab channels | Future value-recovery page, not a launch blocker |
 | Wiping hardware | Hot-swap servers exist | Internal trust roadmap only |
-| Insurance posture | Insured; certificates and additional insured documents can be provided when needed | Trust copy, procurement reassurance, pickup receipt notes |
+| Insurance posture | No coverage claim (held 2026-12-14; policy cancelled 2026-11-14) | Do not use in trust copy until a bound policy and approved wording exist |
 | Wiping/process gap | Wipe tooling, certificate automation, and standardized serial logs still need to be operationalized and tested | Do **not** claim certified data destruction yet |
 
 ## Public offer pillars to build around now
@@ -51,7 +51,7 @@
 | Sentinel-domain email | Looks less improvised than Growth Web email | `team@sentinelitad.com` live mailbox/forwarder confirmed and monitored |
 | Logo/favicons/social card | Search/social trust and less stock-site feel | SVG mark, 512px PNG, favicon, OG image |
 | Local photos | Proves real local operation | Michael/operator photo, vehicle/trailer, bins, staged intake area, representative enterprise gear |
-| Insurance wording | Allows trust without legal overreach | Public wording: “Insured; certificates and additional insured documentation available for approved jobs.” |
+| Insurance wording | Held | No public insurance wording until a bound policy and approved wording exist |
 | Intake receipt template | Lets site show accountability | Fake/sample pickup receipt with non-client test data |
 | Asset/media log template | Demonstrates process | Sample CSV/PDF with fake serials |
 | Downstream partner evidence | Supports responsible recycling claims | Partner certs, accepted materials, public wording permission |
@@ -105,7 +105,7 @@ Confirmed inputs:
 - Public name: **Sentinel IT Asset Disposal and Logistics**.
 - Public email: **team@sentinelitad.com**.
 - Deployment preference: **Cloudflare Pages** for `sentinelitad.com`.
-- Insurance: Sentinel is insured and can provide certificates and additional insured documents. Use that wording; do not publish policy numbers or coverage amounts in the repo.
+- Insurance: no coverage claim anywhere (held 2026-12-14; policy cancelled 2026-11-14). Do not publish policy numbers or coverage amounts in the repo.
 - Placeholders are acceptable until Michael points the site at real photos/assets.
 
 New artifacts requested and started in this repo:
