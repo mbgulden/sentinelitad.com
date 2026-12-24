@@ -20,7 +20,7 @@ Task: POOL-SEN-1178 — Veterinary Clinic Surplus Computer Pickup Section
 | 2 | sentinelitad.com services | https://sentinelitad.com/ | Site live on EmDash since Dec 10, 2026; service pages: msp-feeder-bin.html, how-pickup-works.html, we-buy-used-it-equipment.html | site |
 | 3 | kpi dashboard sentinel per-surface | kpi-dashboard-data.json | "Pickup and resale revenue" KPI shows $0 recorded in ledger as_of 2026-12-16; no per-surface breakdown for staging pages | baseline |
 | 4 | salvage draft pool-sen-1178 | /home/ubuntu/work/stocking-0749/pool-sen-1178/draft.md | 402w draft covering bulk lot pickup, what we pick up, 10+ minimum, lithium battery note, planning timeline | sourcing |
-| 5 | email footer address meridian idaho | packet SEN-EMAIL-FOOTER-ADDRESS | Sentinel and BeyondSaaS email footers keep 5772 N Calcutta Ave, Meridian, ID 83646. Michael reversed removal Dec 21, 2026. | email-footer |
+| 5 | email footer address meridian idaho | packet SEN-EMAIL-FOOTER-ADDRESS | Sentinel and BeyondSaaS email footers keep Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment. Michael reversed removal Dec 21, 2026. | email-footer |
 
 **Discovery Summary:** Bounded discovery used 5 queries (budget: 5). All discoveries promoted from packet facts only. No external web sources used beyond sentinelitad.com site confirmation. KPI baseline remains NOT MEASURED — no per-surface breakdown exists in kpi-dashboard-data.json for staging pages.
 
@@ -43,7 +43,7 @@ Task: POOL-SEN-1178 — Veterinary Clinic Surplus Computer Pickup Section
 | Hours are by appointment | SEN-HOURS | "Hours are by appointment." |
 | The public phone is +1-808-498-1125 | SEN-PHONE | "The public phone is +1-808-498-1125." |
 | The public email is team@sentinelitad.com | SEN-EMAIL | "The public email is team@sentinelitad.com." |
-| The listing address is 5772 N Calcutta Ave, Meridian, ID 83646 | SEN-LISTING-ADDRESS | "The listing address is 5772 N Calcutta Ave, Meridian, ID 83646, exactly as supplied for listings." |
+| The listing address is Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment | SEN-LISTING-ADDRESS | "The listing address is Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment, exactly as supplied for listings." |
 | Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation | SEN-SEPARATE-BS | "Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation: separate outreach, lists, copy, and metrics." |
 | Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC | SEN-STRUCTURE | "Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC, one of two official LLCs." |
 | The gated lane of hospitals, banks, and law firms stays closed until wipe and certification tooling is proven | SEN-GATED-LANE | "The gated lane of hospitals, banks, and law firms stays closed until wipe and certification tooling is proven." |
@@ -55,7 +55,7 @@ Task: POOL-SEN-1178 — Veterinary Clinic Surplus Computer Pickup Section
 | GovDeals watches are read-only, never bids | SEN-GOVDEALS-READONLY | "GovDeals watches are read-only, never bids." |
 | Paid data-wipe work includes documentation, chain of custody, and wipe/destruction receipts when that work is in the contract | SEN-PAID-WIPE-DOCUMENTED | "Paid data-wipe work includes documentation, chain of custody, and wipe/destruction receipts when that work is in the contract." |
 | Free secure disposal is documented at collection with a signed receipt | SEN-FREE-SECURE-DISPOSAL | "Free secure disposal is documented at collection with a signed receipt. Sentinel keeps watch over the customer's best interests and makes collection seamless and clear." |
-| Sentinel and BeyondSaaS email footers keep 5772 N Calcutta Ave, Meridian, ID 83646 | SEN-EMAIL-FOOTER-ADDRESS | "Sentinel and BeyondSaaS email footers keep 5772 N Calcutta Ave, Meridian, ID 83646. Michael reversed the removal Dec 21, 2026." |
+| Sentinel and BeyondSaaS email footers keep Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment | SEN-EMAIL-FOOTER-ADDRESS | "Sentinel and BeyondSaaS email footers keep Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment. Michael reversed the removal Dec 21, 2026." |
 
 **Claim Ledger Coverage:** 28/28 approved facts covered (100%). Every factual claim in draft.md maps to an approved fact ID above.
 

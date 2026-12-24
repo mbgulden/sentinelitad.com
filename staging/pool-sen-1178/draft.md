@@ -103,4 +103,4 @@ A: Call +1-808-498-1125 or email team@sentinelitad.com to confirm your location,
 
 **Contact:** +1-808-498-1125 | team@sentinelitad.com
 
-*Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC, operating separately from BeyondSaaS. Address for correspondence: 5772 N Calcutta Ave, Meridian, ID 83646.*
+*Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC, operating separately from BeyondSaaS. Address for correspondence: Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment.*
