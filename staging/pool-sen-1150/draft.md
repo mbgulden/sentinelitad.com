@@ -12,7 +12,7 @@ For smaller loads under 10 units, a flat rate of $75 applies, waived when the ge
 
 Loose lithium batteries are declined; there is no DDR lithium service [SEN-LITHIUM-DECLINED]. Standalone lithium batteries separate from devices need different disposal handling. Batteries installed inside devices are covered under standard pickup.
 
-Service operates by appointment [SEN-HOURS] within Ada and Canyon counties in the Treasure Valley [SEN-SERVICE-AREA]. Schedule at +1-808-498-1125 [SEN-PHONE] or team@sentinelitad.com [SEN-EMAIL]. The listing address is 5772 N Calcutta Ave, Meridian, ID 83646 [SEN-LISTING-ADDRESS], but coordination happens through scheduling rather than walk-in service [SEN-HOURS].
+Service operates by appointment [SEN-HOURS] within Ada and Canyon counties in the Treasure Valley [SEN-SERVICE-AREA]. Schedule at +1-808-498-1125 [SEN-PHONE] or team@sentinelitad.com [SEN-EMAIL]. The listing address is Meridian, Idaho [SEN-LISTING-ADDRESS], but coordination happens through scheduling rather than walk-in service [SEN-HOURS].
 
 Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC [SEN-STRUCTURE]. Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation [SEN-SEPARATE-BS]. The gated lane for hospitals, banks, and law firms stays closed until wipe and certification tooling is proven [SEN-GATED-LANE].
 
@@ -68,7 +68,7 @@ Claim ledger:
 | Hours by appointment | SEN-HOURS | "Hours are by appointment." |
 | Phone +1-808-498-1125 | SEN-PHONE | "The public phone is +1-808-498-1125." |
 | Email team@sentinelitad.com | SEN-EMAIL | "The public email is team@sentinelitad.com." |
-| Listing address 5772 N Calcutta Ave, Meridian, ID 83646 | SEN-LISTING-ADDRESS | "The listing address is 5772 N Calcutta Ave, Meridian, ID 83646, exactly as supplied for listings; check public display versus verification-only at each submission." |
+| Listing address Meridian, Idaho | SEN-LISTING-ADDRESS | "The listing address is Meridian, Idaho, exactly as supplied for listings; check public display versus verification-only at each submission." |
 | Separate from BeyondSaaS AI implementation | SEN-SEPARATE-BS | "Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation: separate outreach, lists, copy, and metrics." |
 | DBA under Growth Web Development LLC | SEN-STRUCTURE | "Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC, one of two official LLCs." |
 | Gated lane hospitals/banks/law firms closed until tooling proven | SEN-GATED-LANE | "The gated lane of hospitals, banks, and law firms stays closed until wipe and certification tooling is proven." |
