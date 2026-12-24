@@ -71,7 +71,7 @@ Claim ledger:
 | Hours by appointment | SEN-HOURS | "Hours are by appointment." |
 | Public phone +1-808-498-1125 | SEN-PHONE | "The public phone is +1-808-498-1125." |
 | Public email team@sentinelitad.com | SEN-EMAIL | "The public email is team@sentinelitad.com." |
-| Listing address 5772 N Calcutta Ave, Meridian ID | SEN-LISTING-ADDRESS | "The listing address is 5772 N Calcutta Ave, Meridian, ID 83646" |
+| Listing address Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment | SEN-LISTING-ADDRESS | "The listing address is Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment" |
 | Sentinel separate from BeyondSaaS | SEN-SEPARATE-BS | "Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation" |
 | Sentinel ITAD is DBA under Growth Web Development LLC | SEN-STRUCTURE | "Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC" |
 | Gated lane stays closed until tooling proven | SEN-GATED-LANE | "The gated lane of hospitals, banks, and law firms stays closed until wipe and certification tooling is proven." |
@@ -83,6 +83,6 @@ Claim ledger:
 | GovDeals watches read-only, never bids | SEN-GOVDEALS-READONLY | "GovDeals watches are read-only, never bids." |
 | Paid wipe includes documentation/chain-of-custody/receipts | SEN-PAID-WIPE-DOCUMENTED | "Paid data-wipe work includes documentation, chain of custody, and wipe/destruction receipts when that work is in the contract." |
 | Free secure disposal documented with signed receipt | SEN-FREE-SECURE-DISPOSAL | "Free secure disposal is documented at collection with a signed receipt." |
-| Email footer keeps 5772 N Calcutta Ave, Meridian ID | SEN-EMAIL-FOOTER-ADDRESS | "Sentinel and BeyondSaaS email footers keep 5772 N Calcutta Ave, Meridian, ID 83646." |
+| Email footer keeps Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment | SEN-EMAIL-FOOTER-ADDRESS | "Sentinel and BeyondSaaS email footers keep Treasure Valley / Boise-Meridian area (Boise, Meridian, Kuna, Nampa, Caldwell), by appointment." |
 
 FUNNEL_EVENT state=completed task_id=t_85a4e9f0 manifest_id=mf-2a81d645486935aeb0e54966
