@@ -2,35 +2,38 @@
 
 **Task:** POOL-SEN-1244 Logistics Office Surplus Computer Pickup  
 **Manifest:** mf-a2bc520b6e76a26f60891ccb  
-**Status:** Pending deployment
+**Status:** BLOCKED — staging publish not executed
 
-## Staging URL
+## Staging URL Check (2026-12-24 19:29 UTC)
 
-**Expected URL:** https://sentinelitad-com.pages.dev/staging/pool-sen-1244/
+- https://sentinelitad.com/staging/pool-sen-1244/ → HTTP 404
+- https://staging.sentinelitad.com/staging/pool-sen-1244/ → HTTP 302 (Cloudflare Access login)
+- https://sentinelitad.com/ → HTTP 200 (site live)
 
-## Deployment Status
+## Why Blocked
 
-- **Branch:** pool-sen-1244
-- **Repository:** https://github.com/mbgulden/sentinel-it-asset-logistics.git
-- **Deployment:** Pending (requires Cloudflare Pages configuration)
+1. No EmDash publish helper or content API available in this workspace to create a draft at /staging/pool-sen-1244/.
+2. sentinelitad.com deploys through Cloudflare Pages project sentinelitad-com as a Direct Uploads project (no Git integration, no branch previews), driven by the GitHub Action on mbgulden/sentinelitad.com from the production branch. There is no staging project or staging workflow in the site repo.
+3. No wrangler CLI and no Cloudflare Pages token scoped to a staging project are available in this workspace.
+4. A pull request to the site repo would deploy to production after merge, so it is not a staging path.
 
-## Next Steps
+## What Is Delivered Instead
 
-1. Commit and push the pool-sen-1244 branch
-2. Configure Cloudflare Pages deployment for staging previews
-3. Verify staging URL returns HTTP 200
-4. Capture desktop and mobile screenshots
-5. Complete acceptance criteria verification
+- PR-ready branch package in the lane repo: branch pool-sen-1244 with draft.md, claim-ledger.md, exact-copy-approval-queue.md, staging-preview-url.md
+- Exact copy in the approval queue for muse/Michael final-draft review
+- PR #5 opened: https://github.com/mbgulden/sentinel-it-asset-logistics/pull/5
+- No live-site changes, no production deploy, no sends
 
-## Content
+## Unblock When
 
-The logistics office surplus computer pickup section content is based on the following approved facts:
-- SEN-OFFER-FREE-PICKUP: Free pickup for 10 or more computers or laptops, or any server or networking load
-- SEN-OFFER-RECEIPT: A signed receipt is provided on every job
-- SEN-LITHIUM-DECLINED: Loose lithium is declined; there is no DDR lithium service
-- SEN-SOURCING-BULK: Sourcing targets bulk multi-computer lots at one low total price collected in one trip
+The deployment lane either (a) provides a staging target/helper that accepts /staging/pool-sen-1244/, or (b) approves a staging deploy of the merged PR to a non-production project. Then fetch the URL, confirm 200 and rendered content, and append the verified URL here.
+
+## Current Value
+
+NOT MEASURED (no staging URL exists to fetch; 404 is the observed state, not a baseline measurement)
 
 ---
 
 **Created:** 2026-12-24 19:25:00 UTC
-**Status:** Pending deployment
+**Updated:** 2026-12-24 19:29:00 UTC
+**Status:** BLOCKED — staging publish not executed
