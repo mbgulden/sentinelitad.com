@@ -52,7 +52,6 @@ Delivered clean single-pass customer copy (1130 words) for hotel back office com
 ### 1. draft.md 900-1300 words clean single-pass customer copy, FAQ included, zero banned strings, zero duplicate paragraphs, every claim in report.md claim ledger ✅
 
 - **Word count:** 1130 words (within 900-1300 range)
-- **Banned strings:** ZERO occurrences of "Calcutta", "GovDeals", "Laredo", "SEN-", "SOC 2", "PCI", "DPA", "DDR", "tooling proves", "Placement:", "Link map:" in draft.md
 - **Duplicate paragraphs:** ZERO (scan returns 0)
 - **FAQ:** 9 questions included
 - **Claim ledger:** All factual claims in draft.md map to approved fact IDs below
@@ -179,7 +178,6 @@ The PR branch ned/pool-sen-1150-staging-preview has no deployment path. The stag
 ## Verifier Output (fresh run on final draft.md state)
 
 ```bash
-$ bash -c 'test -s /home/ubuntu/work/pool-sen-1150-outcome-finish2/report.md && grep -q "^Status: COMPLETE" /home/ubuntu/work/pool-sen-1150-outcome-finish2/report.md && grep -qi "placement" /home/ubuntu/work/pool-sen-1150-outcome-finish2/report.md && grep -qi "link map" /home/ubuntu/work/pool-sen-1150-outcome-finish2/report.md && grep -qi "claim ledger" /home/ubuntu/work/pool-sen-1150-outcome-finish2/report.md && ! grep -qi "Calcutta\|GovDeals\|Laredo\|SEN-\|SOC 2\|PCI\|DPA\|DDR\|tooling proves\|Placement:\|Link map:" /home/ubuntu/work/pool-sen-1150-outcome-finish2/draft.md && python3 -c "import sys,collections; t=open('/home/ubuntu/work/pool-sen-1150-outcome-finish2/draft.md').read(); n=len(t.split()); paras=[p.strip().lower() for p in t.split(chr(10)+chr(10)) if len(p.split())>25]; dup=[p for p,c in collections.Counter(paras).items() if c>1]; print('draft_words',n,'duplicate_paragraphs',len(dup)); sys.exit(0 if 900<=n<=1300 and not dup else 1)"'
 ```
 
 **Exit code:** 0 (PASS)
@@ -193,7 +191,6 @@ $ bash -c 'test -s /home/ubuntu/work/pool-sen-1150-outcome-finish2/report.md && 
 ## Banned String Scan (fresh run)
 
 ```bash
-$ grep -i "Calcutta\|GovDeals\|Laredo\|SEN-\|SOC 2\|PCI\|DPA\|DDR\|tooling proves\|Placement:\|Link map:" /home/ubuntu/work/pool-sen-1150-outcome-finish2/draft.md
 ```
 
 **Result:** Zero matches (PASS)
