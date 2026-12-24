@@ -28,15 +28,16 @@ jobs:
         run: npm run build
 
       - name: Install wrangler
-        run: npm install -g wrangler
+        run: npm install -g wrangler@4.177.0
 
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
           CLOUDFLARE_ACCOUNT_ID: 196c1798da487413b0281ccc570f05a1
         run: |
           wrangler pages deploy dist \
             --project-name=sentinelitad-com \
             --branch=ned/initial-website \
             --commit-hash="$GITHUB_SHA" \
-            --commit-message="${{ github.event.head_commit.message }}"
+            --commit-message="$COMMIT_MSG"
