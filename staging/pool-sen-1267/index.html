@@ -12,59 +12,115 @@
     body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     .container { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem; }
     .staging-banner { background: #7c2d12; color: #fed7aa; padding: 0.5rem 1rem; text-align: center; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; }
-    h1 { font-size: 1.75rem; line-height: 1.2; margin-bottom: 1rem; color: var(--accent); }
-    h2 { font-size: 1.25rem; margin: 1.5rem 0 0.5rem; color: var(--text); }
-    h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; color: var(--muted); }
-    p { margin-bottom: 1rem; color: var(--text); }
-    .lede { font-size: 1.1rem; color: var(--muted); }
-    ul { margin: 0.5rem 0 1rem 1.5rem; color: var(--text); }
-    li { margin-bottom: 0.5rem; }
-    .cta { display: inline-block; background: var(--accent); color: var(--bg); padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: 600; text-decoration: none; margin: 1rem 0; }
-    .cta:hover { background: #0ea5e9; }
-    .disclaimer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1rem; margin-top: 2rem; }
-    .back-link { display: inline-block; margin-top: 1.5rem; color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1rem 0; margin-bottom: 2rem; }
+    header .container { display: flex; justify-content: space-between; align-items: center; }
+    header .brand { font-size: 1.25rem; color: var(--accent); font-weight: 600; }
+    nav { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.75rem 0; margin-bottom: 2rem; }
+    nav .container { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+    nav a:hover { color: var(--accent); }
+    main { margin-bottom: 3rem; }
+    main h1 { font-size: 2rem; margin-bottom: 1.5rem; color: var(--text); }
+    main h2 { font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; color: var(--accent); }
+    main p { margin-bottom: 1rem; color: var(--muted); }
+    main ul { margin-bottom: 1rem; margin-left: 1.5rem; color: var(--muted); }
+    main li { margin-bottom: 0.5rem; }
+    .cta-button { display: inline-block; background: var(--accent); color: var(--bg); padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 0.375rem; font-weight: 600; margin-top: 1rem; }
+    .cta-button:hover { background: #0ea5e9; }
+    .disclaimer { background: var(--surface); border: 1px solid var(--border); border-radius: 0.375rem; padding: 1rem; margin-top: 2rem; font-size: 0.875rem; color: var(--muted); }
+    .back-link { display: inline-block; color: var(--accent); text-decoration: none; margin-bottom: 2rem; }
     .back-link:hover { text-decoration: underline; }
-    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+    footer { background: var(--surface); border-top: 1px solid var(--border); padding: 1.5rem 0; margin-top: 3rem; text-align: center; color: var(--muted); font-size: 0.875rem; }
   </style>
 </head>
 <body>
-  <div class="staging-banner">STAGING PREVIEW — NOT FOR PUBLICATION</div>
-  <div class="container">
-    <h1>Dental Office Surplus Computer Pickup</h1>
-    <p class="lede">Sentinel ITAD helps dental offices dispose of outdated computers and equipment. We offer free pickup for bulk lots, making it simple to clear out old hardware without the burden of sorting or transport.</p>
-    
-    <h2>Free Pickup for Bulk Lots</h2>
-    <p>When you have 10 or more computers or laptops ready for disposal, Sentinel ITAD provides free pickup service. This works well for dental offices that have accumulated surplus equipment over time. You do not need to deliver equipment to our facility — we come to you.</p>
-    
-    <p>Every pickup includes a signed receipt that documents the collection. This receipt serves as your record that the equipment was collected on a specific date. We keep the documentation straightforward and focused on the pickup itself.</p>
-    
-    <h2>What to Expect</h2>
-    <p>Loose lithium batteries are not accepted through our pickup service. If your surplus equipment includes batteries that are not installed in devices, please plan accordingly before scheduling pickup.</p>
-    
-    <p>Our service is designed for organizations that need a clear, documented way to remove outdated technology from their space. Whether you are clearing out old office computers, upgrading equipment, or disposing of hardware that has reached the end of its useful life, we provide a simple collection process.</p>
-    
-    <h2>Planning Your Pickup</h2>
-    <p>When preparing surplus equipment for pickup, consider what you want to accomplish. Some dental offices remove equipment gradually as they upgrade, while others clear everything at once during a renovation or transition. Both approaches work with our service.</p>
-    
-    <p>If you are planning a larger disposal project, you might want to gather equipment in one location before scheduling pickup. This helps ensure we can collect everything in a single visit. For offices with ongoing equipment turnover, regular pickups can become part of your maintenance routine.</p>
-    
-    <h2>Documentation and Records</h2>
-    <p>The signed receipt we provide confirms the date and nature of your pickup. Keep this documentation with your records if you need proof that equipment was properly collected and removed from your premises.</p>
-    
-    <h2>Getting Started</h2>
-    <p>To arrange pickup for your dental office's surplus computers or equipment, contact Sentinel ITAD to discuss your needs. We will work with you to schedule a time that fits your operations and ensure the process is straightforward.</p>
-    
-    <p>Our focus is IT disposal for organizations like yours. We handle the collection logistics so you can focus on your practice without worrying about where outdated hardware goes.</p>
-    
-    <div class="disclaimer">
-      <p>This is a staging preview for approval. The copy will be published to the main Sentinel ITAD website after review.</p>
+  <div class="staging-banner">STAGING PREVIEW - NOT FOR PRODUCTION</div>
+  
+  <header>
+    <div class="container">
+      <div class="brand">Sentinel ITAD</div>
     </div>
-    
-    <a href="/" class="back-link">← Back to Sentinel ITAD</a>
-    
-    <footer>
+  </header>
+  
+  <nav>
+    <div class="container">
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+  
+  <main>
+    <div class="container">
+      <h1>Dental Office Surplus Computer Pickup</h1>
+      
+      <p><strong>Sentinel IT Asset Disposal and Logistics</strong></p>
+      
+      <p>Are you clearing out a dental office and need to dispose of surplus computers, servers, or networking equipment? Sentinel provides free pickup for dental offices in the Treasure Valley.</p>
+      
+      <h2>Free Pickup for Dental Offices</h2>
+      <p>We offer <strong>free pickup</strong> for 10 or more computers or laptops, or any server or networking load. This is perfect for dental offices upgrading equipment or closing out old offices.</p>
+      
+      <h2>What We Pick Up</h2>
+      <ul>
+        <li>Computers and laptops</li>
+        <li>Servers and networking equipment</li>
+        <li>Monitors and peripherals</li>
+        <li>Office furniture (by appointment)</li>
+      </ul>
+      
+      <h2>Pricing</h2>
+      <ul>
+        <li><strong>Small loads:</strong> $75 flat, waived when the gear has buyback value</li>
+        <li><strong>CRT monitors and TVs:</strong> $25 each with a qualifying load</li>
+        <li><strong>Flat panels:</strong> $15 each only when the load misses the computer, server, or network minimum, and free when it meets it</li>
+        <li><strong>Outside Ada and Canyon counties:</strong> $50 trip fee applies case by case, waived on a qualifying load</li>
+      </ul>
+      
+      <h2>Service Area</h2>
+      <p>We serve <strong>Ada and Canyon counties</strong> in the Treasure Valley, including Meridian, Boise, Nampa, and Caldwell.</p>
+      
+      <h2>Hours</h2>
+      <p><strong>By appointment only.</strong> Call or email to schedule your pickup.</p>
+      
+      <h2>Contact</h2>
+      <ul>
+        <li><strong>Phone:</strong> +1-808-498-1125</li>
+        <li><strong>Email:</strong> team@sentinelitad.com</li>
+        <li><strong>Address:</strong> 5772 N Calcutta Ave, Meridian, ID 83646</li>
+      </ul>
+      
+      <h2>Why Choose Sentinel?</h2>
+      <ul>
+        <li><strong>Free secure disposal</strong> is documented at collection with a signed receipt</li>
+        <li><strong>Sentinel keeps watch</strong> over the customer's best interests</li>
+        <li><strong>Collection is seamless and clear</strong></li>
+      </ul>
+      
+      <h2>Important Notes</h2>
+      <ul>
+        <li>We do NOT offer walk-ins or drop-off services</li>
+        <li>We do NOT provide data wiping or destruction services unless included in a paid contract</li>
+        <li>We do NOT claim certification or insurance we do not have</li>
+      </ul>
+      
+      <p><strong>Schedule your dental office pickup today.</strong></p>
+      
+      <a href="/contact" class="cta-button">Schedule a Pickup</a>
+      
+      <div class="disclaimer">
+        <p>This is a staging preview for approval. The copy will be published to the main Sentinel ITAD website after review.</p>
+      </div>
+      
+      <a href="/" class="back-link">← Back to Sentinel ITAD</a>
+    </div>
+  </main>
+  
+  <footer>
+    <div class="container">
       <p>Sentinel IT Asset Disposal and Logistics | Meridian, ID | By appointment</p>
-    </footer>
-  </div>
+      <p>Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC. We are separate from BeyondSaaS AI implementation services.</p>
+    </div>
+  </footer>
 </body>
 </html>
