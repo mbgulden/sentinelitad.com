@@ -3,7 +3,9 @@
 # Machine-readable index of the public content pages at https://sentinelitad.com/
 # Each entry lists the canonical URL, the page title, the source file in the
 # staging tree (public/<slug>.html), and a one-line description drawn from the
-# page's own head/hero copy. This file indexes 13 content pages.
+# page's own head/hero copy. This file indexes 14 content pages (all .html
+# except 404.html). Deploy to https://sentinelitad.com/llms.txt is gated on
+# Michael's Cloudflare token (bench item SEN-7); this file is staged only.
 
 ## index.html — https://sentinelitad.com/
 - [Sentinel ITAD | Secure IT Asset Disposal and Logistics in Meridian & Boise](https://sentinelitad.com/) — Secure IT asset disposal and logistics for Treasure Valley businesses: local pickup of retired servers, workstations, networking gear, and data-bearing media, with chain-of-custody intake, value recovery, and responsible downstream recycling.
@@ -32,6 +34,9 @@
 ## trailer-program.html — https://sentinelitad.com/trailer-program
 - [Locked Trailer Program | Sentinel ITAD](https://sentinelitad.com/trailer-program) — Sentinel's locked trailer program: a $150 flat fee covers drop-off, a 7-day window, and haul-away inside Ada and Canyon counties, with a $7.50 per-unit credit that zeroes the fee at 20 units.
 
+## thanks.html — https://sentinelitad.com/thanks
+- [Thanks | Sentinel ITAD](https://sentinelitad.com/thanks) — Confirmation page shown after a pickup request or website contact form is submitted.
+
 ## we-buy-retired-it-assets.html — https://sentinelitad.com/we-buy-retired-it-assets
 - [We Buy Retired IT Assets | Office Decommissioning | Treasure Valley | Sentinel ITAD](https://sentinelitad.com/we-buy-retired-it-assets) — Retiring a server room or office? Sentinel ITAD buys the valuable retired IT assets and responsibly handles the rest — one local vendor for the whole decommission in the Treasure Valley.
 
@@ -40,6 +45,3 @@
 
 ## we-buy-used-it-equipment.html — https://sentinelitad.com/we-buy-used-it-equipment
 - [We Buy Used IT Equipment in Boise & Meridian | Sentinel ITAD](https://sentinelitad.com/we-buy-used-it-equipment) — Sentinel ITAD buys used servers, workstations, desktops, laptops, networking gear, and components from Treasure Valley businesses. Fast offers, local pickup, paid on the spot.
-
-## pickup.html — https://sentinelitad.com/pickup
-- [Porch pickup | Sentinel ITAD](https://sentinelitad.com/pickup) — Sentinel picks up retired computers, laptops and servers around Meridian and the Treasure Valley — securely and responsibly recycled, with a signed receipt and a certificate of data destruction on every job.
