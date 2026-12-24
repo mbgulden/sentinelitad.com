@@ -98,6 +98,5 @@ Loads under 10 computers with no server have a $75 flat fee. That fee is waived 
 Call +1-808-498-1125 or email team@sentinelitad.com to schedule a clinic workstation pickup in Ada and Canyon counties.
 
 Sentinel IT Asset Disposal & Logistics
-5772 N Calcutta Ave, Meridian, ID 83646
 +1-808-498-1125
 team@sentinelitad.com

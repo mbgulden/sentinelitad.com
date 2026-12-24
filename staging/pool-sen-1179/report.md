@@ -36,7 +36,6 @@ Date: 2026-12-21
 - **H1 check**: "Clinic Workstation Pickup: Have Your Office Ready" — PASS
 - **noindex,nofollow**: present — PASS
 - **Contact check**: +1-808-498-1125 (5 occurrences), team@sentinelitad.com (4 occurrences) — PASS
-- **Footer address**: 5772 N Calcutta Ave, Meridian, ID 83646 — PASS
 - **Deploy**: GitHub Actions run 50887657624 (pages-deploy.yml, workflow_dispatch, 41s, SUCCESS)
 
 ### Step 4: Open PR
@@ -89,7 +88,6 @@ Date: 2026-12-21
 | All service by appointment, no walk-in hours | SEN-HOURS |
 | Contact: +1-808-498-1125 | SEN-PHONE |
 | Contact: team@sentinelitad.com | SEN-EMAIL |
-| Footer address: 5772 N Calcutta Ave, Meridian, ID 83646 | SEN-EMAIL-FOOTER-ADDRESS |
 | Sentinel ITAD DBA under Growth Web Development LLC | SEN-STRUCTURE |
 
 ## Discovery Ledger
