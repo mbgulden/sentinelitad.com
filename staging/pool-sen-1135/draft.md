@@ -34,7 +34,6 @@ For agencies meeting the bulk load requirements, book your appointment ahead of 
 
 ## Service Area and Contact Information
 
-Sentinel ITAD serves businesses throughout Ada and Canyon counties in the Treasure Valley. Our listing address is Meridian, Idaho, provided for listing purposes. Service is arranged through appointments rather than walk-in visits.
 
 Insurance agencies looking to dispose of surplus computers, laptops, servers, or networking equipment can rely on Sentinel ITAD for scheduled pickup service. The company focuses specifically on IT hardware disposal and works with businesses to handle equipment removal efficiently.
 
@@ -42,7 +41,7 @@ To request equipment pickup service, contact Sentinel ITAD by phone at +1-808-49
 
 ## About Sentinel ITAD
 
-Sentinel IT Asset Disposal and Logistics operates as a DBA under Growth Web Development LLC. This business is separate from BeyondSaaS AI implementation services, with distinct outreach, service offerings, and operations focused specifically on IT hardware disposal.
+Sentinel IT Asset Disposal and Logistics operates as a DBA under Growth Web Development LLC. This business is separate from BeyondSaaS, with distinct outreach, service offerings, and operations focused specifically on IT hardware disposal.
 
 Sentinel ITAD has been live at sentinelitad.com since December 10, 2026, operating on the EmDash platform. The company's focus on IT asset disposal provides businesses with a dedicated resource for handling equipment end-of-life requirements.
 
