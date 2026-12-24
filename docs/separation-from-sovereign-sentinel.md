@@ -35,3 +35,9 @@ Sovereign Sentinel
 Sentinel IT Asset Logistics
   business workflows + sales operations + SOPs
 ```
+
+## Current source-of-truth decision
+
+- `mbgulden/SovereignSentinel` is the canonical repo for infrastructure telemetry, topology, inventory facts, and guarded homelab actions.
+- `mbgulden/sentinel-it-asset-logistics` is the canonical repo for ITAD/SIAL business docs, partner research, outreach, resale operations, listing scripts, shipping scripts, and margin tracking.
+- The temporary `SovereignSentinel/sentinel-itad/` payload is legacy source material only. Its non-secret docs/scripts have been represented in this SIAL workspace; its `.env` is intentionally not migrated or tracked.
