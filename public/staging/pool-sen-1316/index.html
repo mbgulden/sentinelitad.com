@@ -12,9 +12,12 @@
     body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     .container { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem; }
     .staging-banner { background: #7c2d12; color: #fed7aa; padding: 0.5rem 1rem; text-align: center; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; }
+    header { background: var(--surface); padding: 1rem 0; margin-bottom: 2rem; }
+    nav { background: var(--surface); padding: 0.5rem 0; margin-bottom: 2rem; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; justify-content: center; }
+    nav a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
     h1 { font-size: 1.75rem; line-height: 1.2; margin-bottom: 1rem; color: var(--accent); }
     h2 { font-size: 1.25rem; margin: 1.5rem 0 0.5rem; color: var(--text); }
-    h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; color: var(--muted); }
     p { margin-bottom: 1rem; color: var(--text); }
     .lede { font-size: 1.1rem; color: var(--muted); }
     ul { margin: 0.5rem 0 1rem 1.5rem; color: var(--text); }
@@ -25,12 +28,33 @@
     .back-link { display: inline-block; margin-top: 1.5rem; color: var(--accent); text-decoration: none; font-size: 0.9rem; }
     .back-link:hover { text-decoration: underline; }
     footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+    img { max-width: 100%; height: auto; border-radius: 8px; margin: 1.5rem 0; }
   </style>
 </head>
 <body>
   <div class="staging-banner">STAGING PREVIEW — NOT FOR PUBLICATION</div>
+  
+  <header>
+    <div class="container">
+      <p style="font-size: 1.2rem; font-weight: 600; color: var(--accent);">Sentinel ITAD</p>
+    </div>
+  </header>
+  
+  <nav>
+    <div class="container">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/staging/">Staging</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  
   <div class="container">
     <h1>Sentinel architecture office surplus computer pickup section</h1>
+    
+    <img src="/assets/sentinel_hero.jpg" alt="Sentinel ITAD equipment collection">
+    
     <p class="lede">Sentinel ITAD provides computer pickup for architecture offices across Ada and Canyon counties in the Treasure Valley, handling equipment from office closures, relocations, and equipment refreshes.</p>
 
     <h2>Free Pickup for Qualifying Loads</h2>
@@ -51,7 +75,7 @@
     </ul>
 
     <h2>Restrictions</h2>
-    <p>Loose lithium is declined; there is no DDR lithium service. If your IT equipment contains installed batteries, leave the batteries installed in the devices.</p>
+    <p>Loose lithium is declined; there is no DDR lithium service.</p>
 
     <h2>Service Area and Hours</h2>
     <p>The service area is Ada and Canyon counties in the Treasure Valley. All pickups are scheduled by appointment.</p>
