@@ -1,0 +1,43 @@
+# GB-1-013: declare UTF-8 explicitly. HTML routes are listed in both
+# extensionless (live canonical) and .html forms; assets keep their own
+# media types, so no blanket /* Content-Type override is used.
+/
+  Content-Type: text/html; charset=utf-8
+/*.html
+  Content-Type: text/html; charset=utf-8
+/msp-feeder-bin
+  Content-Type: text/html; charset=utf-8
+/how-pickup-works
+  Content-Type: text/html; charset=utf-8
+/trailer-program
+  Content-Type: text/html; charset=utf-8
+/pricing
+  Content-Type: text/html; charset=utf-8
+/faq
+  Content-Type: text/html; charset=utf-8
+/we-buy-used-it-equipment
+  Content-Type: text/html; charset=utf-8
+/we-buy-retired-it-assets
+  Content-Type: text/html; charset=utf-8
+/we-buy-server-ram
+  Content-Type: text/html; charset=utf-8
+/request-pickup
+  Content-Type: text/html; charset=utf-8
+/pickup
+  Content-Type: text/html; charset=utf-8
+/terms
+  Content-Type: text/html; charset=utf-8
+/privacy
+  Content-Type: text/html; charset=utf-8
+/contact
+  Content-Type: text/html; charset=utf-8
+/thanks
+  Content-Type: text/html; charset=utf-8
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/style.css
+  Content-Type: text/css; charset=utf-8
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
