@@ -70,3 +70,15 @@ jobs:
             -H "Content-Type: application/json" \
             --data '{"production_branch":"production"}')
           echo "$resp" | python3 -c "import json,sys; d=json.load(sys.stdin); assert d.get('success'), d.get('errors'); print('production_branch =', d['result']['production_branch'])"
+
+      - name: Verify pages.dev root serves default tree
+        if: github.ref_name == 'ned/initial-website'
+        env:
+          PRIVACY_MARKER: ${{ secrets.PRIVACY_MARKER }}
+        run: |
+          for i in 1 2 3 4 5 6; do
+            python3 scripts/check-pages-root.py && exit 0
+            sleep 10
+          done
+          echo 'ALERT: pages.dev root does not serve default-branch tree'
+          exit 1
