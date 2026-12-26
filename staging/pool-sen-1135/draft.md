@@ -34,7 +34,7 @@ For agencies meeting the bulk load requirements, book your appointment ahead of 
 
 ## Service Area and Contact Information
 
-Sentinel ITAD serves businesses throughout Ada and Canyon counties in the Treasure Valley. Our listing address is 5772 N Calcutta Ave, Meridian, ID 83646, provided for listing purposes. Service is arranged through appointments rather than walk-in visits.
+Sentinel ITAD serves businesses throughout Ada and Canyon counties in the Treasure Valley. Our listing address is Treasure Valley, by appointment, provided for listing purposes. Service is arranged through appointments rather than walk-in visits.
 
 Insurance agencies looking to dispose of surplus computers, laptops, servers, or networking equipment can rely on Sentinel ITAD for scheduled pickup service. The company focuses specifically on IT hardware disposal and works with businesses to handle equipment removal efficiently.
 
