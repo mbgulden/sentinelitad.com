@@ -132,7 +132,10 @@
         <input type="hidden" name="_next" value="https://sentinelitad.com/thanks">
         <!-- Honeypot: hidden from humans, filled by bots. Any value here = silently dropped. -->
         <p class="hp-field" aria-hidden="true">
-          <label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+          <label>Leave this field empty<!-- FORM-SOURCE:START -->
+        <input type="hidden" name="source_page" value="/request-pickup">
+<!-- FORM-SOURCE:END -->
+<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
         </p>
 
         <div class="form-grid-2">
@@ -267,5 +270,41 @@
       });
     })();
   </script>
+<!-- TRACKING:START -->
+<script>
+(function () {
+  var PAGE_PATH = "/request-pickup";
+  var GA_ID = null; // GA4 measurement ID injected at build/deploy; null = dataLayer only.
+  function push(name, params) {
+    params = params || {};
+    params.source_page = PAGE_PATH;
+    if (GA_ID) {
+      try { gtag('event', name, params); } catch (e) {}
+    }
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: name, source_page: PAGE_PATH, landing_page: PAGE_PATH, form_id: params.form_id || 'lead-form' });
+  }
+  window.addEventListener('DOMContentLoaded', function () {
+    var forms = document.querySelectorAll('form.lead-form');
+    var started = {};
+    forms.forEach(function (form, i) {
+      form.addEventListener('focusin', function (e) {
+        if (started[i]) return;
+        if (e.target && e.target.matches('input:not([type=hidden]), textarea, select')) {
+          started[i] = true;
+          push('pickup_form_start', { form_id: 'lead-form-' + (i + 1) });
+        }
+      });
+      form.addEventListener('submit', function () {
+        push('pickup_form_submit', { form_id: 'lead-form-' + (i + 1) });
+      });
+    });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href^="tel:"]');
+      if (a) { push('phone_click', { link_href: a.getAttribute('href') }); }
+    });
+  });
+})();
+</script><!-- TRACKING:END -->
 </body>
 </html>
