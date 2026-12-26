@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title>Sentinel Nonprofit Office Surplus Computer Pickup Section | Sentinel ITAD</title>
-  <meta name="description" content="Free pickup for 10 or more computers or laptops, or any server or networking load. A signed receipt is provided on every job.">
+  <title>Sentinel Nonprofit Surplus Computer Pickup | Sentinel ITAD</title>
+  <meta name="description" content="Sentinel nonprofit surplus computer pickup. Free pickup for 10 or more computers or laptops, or any server or networking load. Signed receipt on every job. Treasure Valley by appointment only.">
   <link rel="canonical" href="/staging/pool-sen-1280/">
   <link rel="stylesheet" href="/style.css">
 </head>
@@ -25,10 +25,10 @@
     <section class="hero">
       <div class="wrap">
         <p class="kicker">Nonprofit office computer pickup</p>
-        <h1>Sentinel nonprofit office surplus computer pickup section</h1>
+        <h1>Sentinel nonprofit surplus computer pickup</h1>
         <p>Clearing out old office equipment from your nonprofit office? We pick up surplus computers, laptops, and networking gear. When your office has 10 or more computers or laptops ready to clear, or any server or networking load, pickup is free; smaller loads are $75 flat, waived when the gear has buyback value.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/#contact">Schedule Pickup</a>
+          <a class="btn btn-primary" href="/#contact" data-cta="nonprofit-pickup" data-source="staging" data-campaign="pool-sen-1280" onclick="trackCTA(this)">Schedule Pickup</a>
           <a class="btn btn-secondary" href="#what-we-pick-up">What We Pick Up</a>
         </div>
       </div>
@@ -79,7 +79,7 @@
     <section class="section" id="schedule">
       <div class="wrap">
         <h2>How to arrange a pickup</h2>
-        <p>To arrange a pickup for your nonprofit office, send the rough counts, asset classes, and pickup city, and we will confirm the appointment and the terms that apply. Call <a href="tel:+180****1125">+1-808-498-1125</a> or email <a href="mailto:team@sentinelitad.com">team@sentinelitad.com</a>.</p>
+        <p>To arrange a pickup for your nonprofit office, send the rough counts, asset classes, and pickup city, and we will confirm the appointment and the terms that apply. Call <a href="tel:+180****1125" data-cta="nonprofit-phone" data-source="staging" data-campaign="pool-sen-1280" onclick="trackCTA(this)">+1-808-498-1125</a> or email <a href="mailto:team@sentinelitad.com" data-cta="nonprofit-email" data-source="staging" data-campaign="pool-sen-1280" onclick="trackCTA(this)">team@sentinelitad.com</a>.</p>
       </div>
     </section>
   </main>
@@ -87,7 +87,7 @@
     <div class="wrap">
       <h2>Ready to clear out your nonprofit office equipment?</h2>
       <p>Free pickup for 10 or more computers or laptops, or any server or networking load. A signed receipt is provided on every job.</p>
-      <a class="btn btn-primary" href="/#contact">Schedule Pickup</a>
+      <a class="btn btn-primary" href="/#contact" data-cta="nonprofit-pickup" data-source="staging" data-campaign="pool-sen-1280" onclick="trackCTA(this)">Schedule Pickup</a>
     </div>
   </div>
   <footer class="footer">
@@ -115,5 +115,24 @@
     </div>
     <div class="wrap copyright">© 2026 Sentinel IT Asset Disposal. All rights reserved.</div>
   </footer>
+
+  <script>
+    function trackCTA(el) {
+      // Track CTA clicks with campaign data
+      const cta = el.getAttribute('data-cta');
+      const source = el.getAttribute('data-source');
+      const campaign = el.getAttribute('data-campaign');
+      if (window.gtag) {
+        gtag('event', 'cta_click', {
+          'cta_name': cta,
+          'cta_source': source,
+          'campaign': campaign,
+          'page': '/staging/pool-sen-1280/'
+        });
+      }
+      // Fallback: log to console for verification
+      console.log('CTA clicked:', {cta, source, campaign});
+    }
+  </script>
 </body>
 </html>
