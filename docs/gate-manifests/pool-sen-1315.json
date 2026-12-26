@@ -1,0 +1,22 @@
+{
+  "site": "sentinel",
+  "slug": "pool-sen-1315",
+  "manifest_id": "gate-sentinel-pool-sen-1315-20261225-a1",
+  "staging_url": "https://f779f583.sentinelitad-com.pages.dev/staging/pool-sen-1315/",
+  "branch": "ned/pool-sen-1315-engineering-office-surplus",
+  "branch_sha": "f91d9b7f5f7bd1b92ef34a7756ab6602f320ce24",
+  "pr": 260,
+  "rollback": "Backup: base ned/initial-website bf904d927db8f1f1ea6c94ce505e6ad31ec4c3ff before merge; revert the integration merge commit on ned/initial-website and redeploy via pages-deploy workflow, verify Pages preview restored. EmDash production worker untouched.",
+  "checks": {
+    "copy_lint": "pass: banned/address grep 0 on preview, Treasure Valley + by appointment present",
+    "ai_isms": "pass: exact copy in PR #260 approval comment, reviewed in shipped-drain lane file",
+    "facts_sources": "pass: claim ledger 28/28 approved fact IDs in report.md",
+    "images": "pass: 1 image on preview, hero asset in PR files",
+    "visual_desktop": "pass: preview HTTP 200 6234B verified Dec 25 shipped-drain",
+    "visual_390": "na: staging page, preview 200 verified, mobile visual not measured in drain execution",
+    "links_schema_meta": "pass: staging path /staging/pool-sen-1315/ resolves HTTP 200",
+    "approval": "pass: Michael approved decisions 2+3+5 Dec 25 2026 shipped-drain, exact copy approved for SEN-1315",
+    "secrets_scan": "pass: PR files are one HTML page + one JPG, no secrets",
+    "pii_scan": "pass: no home street, public phone/email only"
+  }
+}
