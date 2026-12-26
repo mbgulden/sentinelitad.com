@@ -1,0 +1,22 @@
+{
+  "site": "sentinel",
+  "slug": "sentinel-drain-20261225",
+  "manifest_id": "gate-sentinel-drain-20261225-a1",
+  "staging_url": "https://f779f583.sentinelitad-com.pages.dev/staging/pool-sen-1315/",
+  "production_host": "sentinelitad.com",
+  "branch": "batch/sentinel-drain-20261225",
+  "base": "ned/initial-website@bf904d927db8f1f1ea6c94ce505e6ad31ec4c3ff",
+  "rollback": "Backup: base ned/initial-website bf904d927db8f1f1ea6c94ce505e6ad31ec4c3ff; revert the integration merge commit on ned/initial-website, redeploy via pages-deploy workflow, verify sentinelitad-com.pages.dev staging pages restored; EmDash production worker untouched by this merge.",
+  "checks": {
+    "copy_lint": "pass: banned/home-street scan clean on 9 ready pages and 16 disclaimer-cleaned base pages, Treasure Valley + by appointment present on 9",
+    "ai_isms": "na: exact copy approved as-is by Michael Dec 25, no copy rewrite except disclaimer sentence removal",
+    "facts_sources": "pass: claim ledgers present 9/9 in lane-sentinel.md, pricing/free pickup/signed receipt per approved facts",
+    "images": "pass: 1294 and 1315 images carried from approved branches, other pages text",
+    "visual_desktop": "pass: previews HTTP 200 verified Dec 25 lane file for 9 ready",
+    "visual_390": "na: mobile visual not measured in drain execution, pages are staging-path sections",
+    "links_schema_meta": "pass: staging paths resolve on branch previews, titles present",
+    "approval": "pass: Michael approved decisions 2+3+5 Dec 25 2026, 9 ready exact copy + 101 on-base batch promotion + holds repair, SEN-1319 excluded",
+    "secrets_scan": "pass: diff is HTML/JPG/manifest only, no secrets",
+    "pii_scan": "pass: home street scan clean, public phone/email only"
+  }
+}
