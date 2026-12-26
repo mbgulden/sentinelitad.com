@@ -44,7 +44,7 @@ For example, 72 computers were collected for $48 total at a Laredo university au
 
 ## Contact
 
-Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC, one of two official LLCs. Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation: separate outreach, lists, copy, and metrics. The public phone is +1-808-498-1125. The public email is team@sentinelitad.com. Sentinel is based at 5772 N Calcutta Ave, Meridian, ID 83646.
+Sentinel IT Asset Disposal and Logistics is a DBA under Growth Web Development LLC, one of two official LLCs. Sentinel is IT hardware disposal, separate from BeyondSaaS AI implementation: separate outreach, lists, copy, and metrics. The public phone is +1-808-498-1125. The public email is team@sentinelitad.com. Sentinel is based at Treasure Valley, by appointment.
 
 ## Getting Started
 
