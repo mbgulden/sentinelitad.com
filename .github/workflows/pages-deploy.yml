@@ -27,16 +27,58 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Install wrangler
-        run: npm install -g wrangler
+      - name: Privacy marker gate
+        env:
+          PRIVACY_MARKER: ${{ secrets.PRIVACY_MARKER }}
+        run: python3 scripts/check-privacy-marker.py --require-pattern dist public staging src
 
+      - name: Install wrangler
+        run: npm install -g wrangler@4.177.0
+
+      # Production-branch guard (2026-12-26): the Pages project's production
+      # branch is "production", a name no git branch uses. Only a deploy from
+      # the default branch maps to it. Old branch copies of this workflow
+      # hardcode --branch=ned/initial-website; that now lands as a preview
+      # deployment and can never become the pages.dev root.
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: 196c1798da487413b0281ccc570f05a1
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          if [ "$GITHUB_REF_NAME" = "ned/initial-website" ]; then
+            DEPLOY_BRANCH="production"
+          else
+            DEPLOY_BRANCH="$GITHUB_REF_NAME"
+          fi
+          echo "Deploying ref $GITHUB_REF_NAME as Pages branch $DEPLOY_BRANCH"
           wrangler pages deploy dist \
             --project-name=sentinelitad-com \
-            --branch=ned/initial-website \
+            --branch="$DEPLOY_BRANCH" \
             --commit-hash="$GITHUB_SHA" \
-            --commit-message="${{ github.event.head_commit.message }}"
+            --commit-message="$COMMIT_MSG"
+
+      - name: Ensure Pages production branch is production
+        if: github.ref_name == 'ned/initial-website'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          resp=$(curl -sS -X PATCH \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/sentinelitad-com" \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            -H "Content-Type: application/json" \
+            --data '{"production_branch":"production"}')
+          echo "$resp" | python3 -c "import json,sys; d=json.load(sys.stdin); assert d.get('success'), d.get('errors'); print('production_branch =', d['result']['production_branch'])"
+
+      - name: Verify pages.dev root serves default tree
+        if: github.ref_name == 'ned/initial-website'
+        env:
+          PRIVACY_MARKER: ${{ secrets.PRIVACY_MARKER }}
+        run: |
+          for i in 1 2 3 4 5 6; do
+            python3 scripts/check-pages-root.py && exit 0
+            sleep 10
+          done
+          echo 'ALERT: pages.dev root does not serve default-branch tree'
+          exit 1
