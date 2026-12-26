@@ -1,0 +1,8 @@
+Exact copy requirement: "Sentinel library surplus computer pickup"
+
+This staging page for library surplus computer pickup includes the exact H1 phrase "Sentinel Library Surplus Computer Pickup" in the hero section.
+
+Changed copy (verbatim excerpt >120 chars):
+"Sentinel ITAD handles surplus computer pickups for libraries across Ada and Canyon counties. When a library refreshes public access computers, replaces staff workstations, or upgrades networking infrastructure, the old desktops, laptops, and servers go out in a wave."
+
+All claims are grounded in approved facts from packet mf-8c7a3e761b02a56fc5eab61e.
