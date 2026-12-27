@@ -9,153 +9,23 @@
   <link rel="canonical" href="https://sentinelitad.com/construction-trailer-laptop-disposal">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --blue-900: #0f172a;
-      --blue-800: #1e293b;
-      --blue-700: #334155;
-      --blue-600: #475569;
-      --blue-500: #64748b;
-      --blue-100: #f1f5f9;
-      --white: #ffffff;
-      --accent: #0ea5e9;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.6;
-      color: var(--blue-800);
-      background: var(--white);
-    }
-    h1, h2, h3 { font-family: 'Sora', sans-serif; font-weight: 700; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-    header {
-      background: var(--blue-900);
-      color: var(--white);
-      padding: 20px 0;
-    }
-    header .container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--white);
-      text-decoration: none;
-    }
-    nav a {
-      color: var(--white);
-      text-decoration: none;
-      margin-left: 24px;
-      font-weight: 500;
-    }
-    .hero {
-      background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
-      color: var(--white);
-      padding: 80px 0;
-      text-align: center;
-    }
-    .hero h1 {
-      font-size: 42px;
-      margin-bottom: 20px;
-      line-height: 1.2;
-    }
-    .hero p {
-      font-size: 20px;
-      margin-bottom: 32px;
-      opacity: 0.95;
-    }
-    .cta-button {
-      display: inline-block;
-      background: var(--accent);
-      color: var(--white);
-      padding: 16px 32px;
-      font-size: 18px;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 8px;
-      transition: background 0.2s;
-    }
-    .cta-button:hover {
-      background: #0284c7;
-    }
-    section {
-      padding: 60px 0;
-    }
-    section h2 {
-      font-size: 32px;
-      margin-bottom: 24px;
-      color: var(--blue-900);
-    }
-    section p {
-      font-size: 18px;
-      margin-bottom: 16px;
-      color: var(--blue-700);
-    }
-    .features {
-      background: var(--blue-100);
-    }
-    .feature-list {
-      display: grid;
-      gap: 24px;
-      margin-top: 32px;
-    }
-    .feature-item {
-      background: var(--white);
-      padding: 24px;
-      border-radius: 8px;
-      border-left: 4px solid var(--accent);
-    }
-    .feature-item h3 {
-      font-size: 20px;
-      margin-bottom: 12px;
-      color: var(--blue-900);
-    }
-    .disclaimer {
-      background: #fef3c7;
-      border-left: 4px solid #f59e0b;
-      padding: 20px;
-      margin: 24px 0;
-      border-radius: 4px;
-    }
-    .disclaimer ul {
-      margin-left: 20px;
-      margin-top: 12px;
-    }
-    .disclaimer li {
-      margin-bottom: 8px;
-      color: var(--blue-800);
-    }
-    footer {
-      background: var(--blue-900);
-      color: var(--white);
-      padding: 40px 0;
-      text-align: center;
-    }
-    footer p {
-      opacity: 0.8;
-      margin-bottom: 12px;
-    }
-    @media (max-width: 768px) {
-      .hero h1 { font-size: 32px; }
-      .hero p { font-size: 18px; }
-      nav a { margin-left: 16px; font-size: 14px; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/style.css">
 </head>
-<body>
-  <header>
-    <div class="container">
-      <a href="/" class="brand">Sentinel ITAD</a>
-      <nav>
-        <a href="/#services">Services</a>
-        <a href="/#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+<body class="staging-page">
+  <header class="site-header">
+  <a class="brand" href="/" aria-label="Sentinel ITAD home"><img class="brand-logo" src="/assets/logo.svg" alt="" width="32" height="32"><span>Sentinel ITAD</span></a>
+  <nav>
+    <a href="/#services">Services</a>
+    <a href="/msp-feeder-bin.html">MSP bins</a>
+    <a href="/how-pickup-works.html">Pickup process</a>
+    <a href="/we-buy-used-it-equipment.html">We buy gear</a>
+    <a href="/faq.html">FAQ</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="/request-pickup">Request pickup</a>
+</header>
 
   <section class="hero">
     <div class="container">
@@ -170,7 +40,7 @@
       <h2>Free Pickup for Qualifying Loads</h2>
       <p>We pick up for free when the load is 10 or more computers or laptops, or any server or networking load. Smaller loads have a flat fee — we'll quote it before we roll.</p>
       <p>Every job comes with a signed receipt. You get a record of what went out, when, and where it went.</p>
-      
+
       <div class="feature-list">
         <div class="feature-item">
           <h3>What We Handle</h3>
@@ -202,7 +72,7 @@
     <div class="container">
       <h2>Service Area</h2>
       <p>We serve Ada and Canyon counties in the Treasure Valley. If you're outside that area, call and we'll work out the details.</p>
-      
+
       <div class="disclaimer">
         <strong>What we don't claim:</strong>
         <ul>

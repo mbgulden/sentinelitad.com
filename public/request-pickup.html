@@ -16,29 +16,9 @@
   <link rel="canonical" href="https://sentinelitad.com/request-pickup">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Geist+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <style>
-    .form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
-    .equip-row { display: grid; grid-template-columns: 1.6fr 1fr auto; gap: .5rem; margin-bottom: .5rem; }
-    .equip-row select, .equip-row input { padding: .85rem; }
-    .equip-remove {
-      border: 1px solid var(--line); background: var(--surface-2); color: var(--muted);
-      border-radius: .55rem; padding: 0 .85rem; font-weight: 800; cursor: pointer; font: inherit; font-size: 1.05rem;
-    }
-    .equip-remove:hover { color: var(--ink); border-color: var(--teal); }
-    .add-equip { justify-self: start; }
-    .form-hint { color: var(--muted); font-size: .85rem; margin: 0; }
-    /* Honeypot: visually hidden, never labeled. Bots fill it, humans don't see it.
-       FormSubmit silently drops any submission that has a value in _honey. */
-    .hp-field { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
-    .hp-field input { display: none; }
-    @media (max-width: 560px) {
-      .form-grid-2 { grid-template-columns: 1fr; }
-      .equip-row { grid-template-columns: 1fr 1fr; }
-      .equip-remove { grid-column: 1 / -1; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
