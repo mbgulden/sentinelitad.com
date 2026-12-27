@@ -71,6 +71,13 @@ def normalize(p: Path) -> bool:
             if "<header" in t else re.sub(r'(<body[^>]*>)', r'\1\n' + HEADER, t, count=1)
     if "<footer" not in t and "site-footer" not in t:
         t = t.replace("</body>", FOOTER + "\n</body>", 1) if "</body>" in t else t + FOOTER
+    # 6. Chrome belongs to the page, not inside a narrow content container.
+    m = re.search(r'<header class="site-header">.*?</header>', t, re.S)
+    if m and re.search(r'<div class="(?:container|wrap)"[^>]*>\s*$', t[:m.start()]):
+        header = m.group(0)
+        t = t[:m.start()] + t[m.end():]
+        t = re.sub(r'(<body[^>]*>(?:\s*<div class="staging-banner">.*?</div>)?)',
+                   lambda mm: mm.group(1) + "\n" + header, t, count=1, flags=re.S)
     if t != orig:
         p.write_text(t)
         return True
