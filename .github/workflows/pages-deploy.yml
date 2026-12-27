@@ -26,11 +26,6 @@ jobs:
         run: npm ci
 
       - name: Build
-
-      - name: Copy staging to dist
-        run: |
-          cp -r staging dist/staging
-          ls -la dist/staging/
         run: npm run build
 
       - name: Install wrangler
