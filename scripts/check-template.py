@@ -40,6 +40,19 @@ def check(root=ROOT):
                    ("#F7FAFB", "#071A2B"), ("#071A2B", "#ffffff")]:
         if contrast(fg, bg) < 4.5:
             errs.append(f"contrast {fg} on {bg} = {contrast(fg,bg):.2f} < 4.5")
+    # Mobile nav mechanics must exist in canonical CSS/JS (Dec 27, 2026).
+    nav_js = root / "public/nav.js"
+    if not nav_js.exists():
+        errs.append("public/nav.js missing (mobile nav mechanics)")
+    else:
+        js = nav_js.read_text()
+        for needle in ("nav-toggle", "nav-open", "aria-expanded", "aria-controls", "Escape"):
+            if needle not in js:
+                errs.append(f"public/nav.js missing {needle}")
+    for label, sheet in (("style.css", css), ("theme.css", theme)):
+        for needle in (".nav-toggle", ".nav-open", "2.75rem"):
+            if needle not in sheet:
+                errs.append(f"{label} missing mobile-nav rule {needle}")
     pages = []
     for base in ("public", "staging"):
         pages += [p for p in sorted((root / base).rglob("*.html")) if "partials" not in p.parts]
@@ -59,6 +72,12 @@ def check(root=ROOT):
         for s in re.findall(r"<style[^>]*>(.*?)</style>", t, re.S):
             if len(s) > 500:
                 errs.append(f"{rel}: inline style block {len(s)}B > 500")
+        if 'class="nav-toggle"' not in t or 'aria-expanded' not in t or 'aria-controls="primary-nav"' not in t:
+            errs.append(f"{rel}: no mobile nav toggle (button/aria-expanded/aria-controls)")
+        if 'id="primary-nav"' not in t:
+            errs.append(f"{rel}: no primary-nav panel id")
+        if "/nav.js" not in t:
+            errs.append(f"{rel}: no /nav.js mobile nav script")
         if staging and "noindex" not in t:
             errs.append(f"{rel}: staging without noindex")
     for p in sorted((root / "src/pages").rglob("*.astro")):

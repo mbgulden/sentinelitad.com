@@ -120,3 +120,41 @@ footer a { color: var(--teal); font-weight: 700; }
   .actions, .hero-bullets { flex-direction: column; grid-template-columns: 1fr; align-items: stretch; }
   .grid, .timeline, .proof-list { grid-template-columns: 1fr; }
 }
+
+/* === Mobile nav (reconciled from live EmDash Dec 1 block, Dec 27 2026) ===
+   Under 880px the header nav is hidden; .nav-toggle (44px) opens it as a
+   full-width panel via .nav-open on the header/nav container. Mechanics in
+   /nav.js. Covers canonical .site-header plus .site-nav and header.topbar
+   dialects so every page gets the same mobile nav. */
+.nav-toggle { display: none; }
+@media (max-width: 880px) {
+  .site-header, .site-nav, header.topbar .wrap { flex-wrap: wrap; }
+  nav.site-nav { display: flex; }
+  .nav-toggle {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 2.75rem; height: 2.75rem; min-width: 2.75rem; min-height: 2.75rem;
+    margin-left: auto; flex: 0 0 auto; padding: 0;
+    border: 1px solid var(--line); border-radius: .55rem;
+    background: var(--surface); color: var(--ink); cursor: pointer;
+    font-size: 1.25rem; line-height: 1;
+  }
+  .nav-toggle:focus-visible { outline: 3px solid rgba(60,194,211,.55); outline-offset: 2px; }
+  .site-header nav, .site-nav .nav-links, header.topbar .navlinks {
+    display: none; order: 3; flex-basis: 100%;
+  }
+  .site-header.nav-open nav, .site-nav.nav-open .nav-links,
+  header.topbar.nav-open .navlinks, header.nav-open nav {
+    display: flex; flex-direction: column; align-items: stretch; gap: 0;
+  }
+  .site-header.nav-open nav a, .site-nav.nav-open .nav-links a,
+  header.topbar.nav-open .navlinks a, header.nav-open nav a {
+    padding: .85rem .25rem; border-top: 1px solid var(--line);
+    min-height: 2.75rem; display: flex; align-items: center;
+  }
+  .site-header.nav-open .nav-cta { order: 4; }
+}
+@media (max-width: 560px) {
+  .site-header.nav-open .nav-cta {
+    display: inline-flex; flex: 1 1 100%; justify-content: center; margin-top: .75rem;
+  }
+}

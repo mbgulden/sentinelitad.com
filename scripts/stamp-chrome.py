@@ -24,7 +24,7 @@ How it works:
     does not target it).
   - thanks.html has no chrome of its own; the script inserts the standard
     header after <body> and the footer before </body>.
-  - privacy.html / terms.html keep their minimal header (brand + CTA, no nav)
+  - privacy.html / terms.html carry the full nav (mobile nav, Dec 27 2026)
     and no footer -- preserved exactly as today.
 
 Workflow:
@@ -48,42 +48,52 @@ FOOTER_OPEN = "<!-- CHROME:FOOTER -->"
 FOOTER_CLOSE = "<!-- /CHROME:FOOTER -->"
 
 # Nav item variants. hrefs are root-relative so one template serves every page.
-NAV_FULL6 = [
+# Synced to the live/preview desktop nav Dec 27, 2026 (mobile-nav fix):
+# stamping must never drop desktop links.
+NAV_MAIN = [
     ("/#services", "Services"),
-    ("msp-feeder-bin.html", "MSP bins"),
-    ("how-pickup-works.html", "Pickup process"),
-    ("we-buy-used-it-equipment.html", "We buy gear"),
-    ("faq.html", "FAQ"),
+    ("msp-feeder-bin", "MSP bins"),
+    ("how-pickup-works", "Pickup process"),
+    ("trailer-program", "Trailer program"),
+    ("we-buy-used-it-equipment", "We buy gear"),
+    ("faq", "FAQ"),
+    ("pricing", "Pricing"),
     ("/#contact", "Contact"),
 ]
-NAV_SLIM5 = [
+NAV_HOME = [
     ("/#services", "Services"),
-    ("msp-feeder-bin.html", "MSP bins"),
-    ("how-pickup-works.html", "Pickup process"),
-    ("faq.html", "FAQ"),
+    ("msp-feeder-bin", "MSP bins"),
+    ("how-pickup-works", "Pickup process"),
+    ("pricing", "Pricing"),
+    ("trailer-program", "Trailer program"),
+    ("we-buy-used-it-equipment", "We buy gear"),
+    ("faq", "FAQ"),
+    ("pickup", "Porch pickup"),
     ("/#contact", "Contact"),
 ]
+NAV_PICKUP = [x for x in NAV_MAIN if x[1] != "We buy gear"][:-1] + [("pickup", "Porch pickup"), ("/#contact", "Contact")]
+NAV_FULL6 = NAV_MAIN
 
 # Per-page chrome config. `active` is the nav href of the current page (or None).
 # `footer: False` preserves pages that intentionally have no footer.
 PAGES = {
-    "index.html":                    {"brand": "/", "nav": NAV_FULL6, "cta": "/#contact", "cta_text": "Request pickup", "active": None},
-    "how-pickup-works.html":         {"brand": "/", "nav": NAV_SLIM5, "cta": "/#contact", "cta_text": "Request pickup", "active": "how-pickup-works.html"},
-    "msp-feeder-bin.html":           {"brand": "/", "nav": NAV_SLIM5, "cta": "/#contact", "cta_text": "Request pickup", "active": "msp-feeder-bin.html"},
-    "we-buy-used-it-equipment.html": {"brand": "/", "nav": NAV_FULL6, "cta": "#sell",     "cta_text": "Get an offer",   "active": "we-buy-used-it-equipment.html"},
-    "we-buy-server-ram.html":        {"brand": "/", "nav": NAV_FULL6, "cta": "#sell",     "cta_text": "Get an offer",   "active": None},
-    "we-buy-retired-it-assets.html": {"brand": "/", "nav": NAV_FULL6, "cta": "#sell",     "cta_text": "Get an offer",   "active": None},
-    "faq.html":                      {"brand": "/", "nav": NAV_FULL6, "cta": "/#contact", "cta_text": "Request pickup", "active": "faq.html"},
-    "privacy.html":                  {"brand": "/", "nav": None,      "cta": "/#contact", "cta_text": "Request pickup", "active": None, "footer": False},
-    "terms.html":                    {"brand": "/", "nav": None,      "cta": "/#contact", "cta_text": "Request pickup", "active": None, "footer": False},
-    "thanks.html":                   {"brand": "/", "nav": NAV_FULL6, "cta": "/#contact", "cta_text": "Request pickup", "active": None},
+    "index.html":                    {"brand": "/", "nav": NAV_HOME, "cta": "/#contact", "cta_text": "Request pickup", "active": None},
+    "how-pickup-works.html":         {"brand": "/", "nav": NAV_PICKUP, "cta": "/#contact", "cta_text": "Request pickup", "active": "how-pickup-works"},
+    "msp-feeder-bin.html":           {"brand": "/", "nav": [x for x in NAV_MAIN if x[1] != "We buy gear"], "cta": "/#contact", "cta_text": "Request pickup", "active": "msp-feeder-bin"},
+    "we-buy-used-it-equipment.html": {"brand": "/", "nav": NAV_MAIN, "cta": "#sell",     "cta_text": "Get an offer",   "active": "we-buy-used-it-equipment"},
+    "we-buy-server-ram.html":        {"brand": "/", "nav": NAV_MAIN, "cta": "#sell",     "cta_text": "Get an offer",   "active": None},
+    "we-buy-retired-it-assets.html": {"brand": "/", "nav": NAV_MAIN, "cta": "#sell",     "cta_text": "Get an offer",   "active": None},
+    "faq.html":                      {"brand": "/", "nav": NAV_MAIN, "cta": "/#contact", "cta_text": "Request pickup", "active": "faq"},
+    "privacy.html":                  {"brand": "/", "nav": NAV_MAIN, "cta": "/#contact", "cta_text": "Request pickup", "active": None, "footer": False},
+    "terms.html":                    {"brand": "/", "nav": NAV_MAIN, "cta": "/#contact", "cta_text": "Request pickup", "active": None, "footer": False},
+    "thanks.html":                   {"brand": "/", "nav": NAV_MAIN, "cta": "/#contact", "cta_text": "Request pickup", "active": None},
 }
 
 
 def render_nav(items, active):
     if not items:
         return ""
-    lines = ['  <nav aria-label="Primary navigation">']
+    lines = ['  <nav id="primary-nav" aria-label="Primary navigation">']
     for href, label in items:
         cur = ' aria-current="page"' if href == active else ""
         lines.append(f'    <a href="{href}"{cur}>{label}</a>')
