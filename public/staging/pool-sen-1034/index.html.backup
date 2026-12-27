@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Server Rack Removal & Bulk Equipment Pickup for Ada and Canyon Counties | Sentinel ITAD Treasure Valley</title>
+  <meta name="description" content="Free pickup for 10+ computers or any server load. Server rack removal with signed receipt. By appointment. Ada and Canyon counties.">
+  <link rel="canonical" href="https://sentinelitad.com/server-rack-removal">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-900: #0f172a;
+      --blue-800: #1e293b;
+      --blue-700: #334155;
+      --blue-600: #475569;
+      --blue-500: #64748b;
+      --blue-100: #f1f5f9;
+      --white: #ffffff;
+      --accent: #0ea5e9;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      color: var(--blue-800);
+      background: var(--white);
+    }
+    h1, h2, h3 { font-family: 'Sora', sans-serif; font-weight: 700; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    header {
+      background: var(--blue-900);
+      color: var(--white);
+      padding: 20px 0;
+    }
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--white);
+      text-decoration: none;
+    }
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      margin-left: 24px;
+      font-weight: 500;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+      color: var(--white);
+      padding: 80px 0;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 32px;
+      opacity: 0.95;
+    }
+    .cta-button {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 16px 32px;
+      font-size: 18px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    .cta-button:hover {
+      background: #0284c7;
+    }
+    section {
+      padding: 60px 0;
+    }
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 24px;
+      color: var(--blue-900);
+    }
+    section p {
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: var(--blue-700);
+    }
+    .features {
+      background: var(--blue-100);
+    }
+    .feature-list {
+      display: grid;
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .feature-item {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 8px;
+      border-left: 4px solid var(--accent);
+    }
+    .feature-item h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: var(--blue-900);
+    }
+    .pricing {
+      background: var(--blue-100);
+    }
+    .pricing-grid {
+      display: grid;
+      gap: 20px;
+      margin-top: 24px;
+    }
+    .pricing-item {
+      background: var(--white);
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid var(--accent);
+    }
+    .pricing-item h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: var(--blue-900);
+    }
+    .pricing-item p {
+      font-size: 16px;
+      margin-bottom: 0;
+      color: var(--blue-700);
+    }
+    .disclaimer {
+      background: #fef3c7;
+      border-left: 4px solid #f59e0b;
+      padding: 20px;
+      margin: 24px 0;
+      border-radius: 4px;
+    }
+    .disclaimer ul {
+      margin-left: 20px;
+      margin-top: 12px;
+    }
+    .disclaimer li {
+      margin-bottom: 8px;
+      color: var(--blue-800);
+    }
+    footer {
+      background: var(--blue-900);
+      color: var(--white);
+      padding: 40px 0;
+      text-align: center;
+    }
+    footer p {
+      opacity: 0.8;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 32px; }
+      .hero p { font-size: 18px; }
+      nav a { margin-left: 16px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="/" class="brand">Sentinel ITAD</a>
+      <nav>
+        <a href="/#services">Services</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Server Rack Removal. Bulk Equipment Pickup. Signed Receipt.</h1>
+      <p>We remove server racks and bulk equipment loads by appointment. Every job comes with a signed receipt documenting the equipment removed.</p>
+      <a href="tel:+180****1125" class="cta-button">Call +1-808-498-1125</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <h2>Free Pickup for Server and Bulk Loads</h2>
+      <p>We pick up for free when you have 10 or more computers or laptops, or any server or networking load. Smaller loads start at $75 flat, waived when your gear has buyback value.</p>
+      <p>Every job comes with a signed receipt. You get a record of what went out, when, and where it went.</p>
+      
+      <div class="feature-list">
+        <div class="feature-item">
+          <h3>What We Pick Up</h3>
+          <p>Server racks, server loads, networking gear, and bulk computer lots ready for removal.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Loose Lithium — Declined</h3>
+          <p>We decline loose lithium batteries. There is no DDR lithium service.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Monitors and Flat Panels</h3>
+          <p>CRT monitors and TVs are $25 each with a qualifying load. Flat panels are $15 each only when the load misses the minimum.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <div class="container">
+      <h2>Pricing for Bulk Loads</h2>
+      <div class="pricing-grid">
+        <div class="pricing-item">
+          <h3>Small Loads</h3>
+          <p>$75 flat, waived when your gear has buyback value.</p>
+        </div>
+        <div class="pricing-item">
+          <h3>Outside Service Area</h3>
+          <p>$50 trip fee applies case by case, waived on a qualifying load.</p>
+        </div>
+        <div class="pricing-item">
+          <h3>CRT Monitors & TVs</h3>
+          <p>$25 each with a qualifying load.</p>
+        </div>
+        <div class="pricing-item">
+          <h3>Flat Panels</h3>
+          <p>$15 each only when the load misses the computer, server, or network minimum. Free when it meets it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>How It Works</h2>
+      <p><strong>1.</strong> Tell us what's in the rack: server count, networking gear, bulk computer lots, location.</p>
+      <p><strong>2.</strong> We schedule a pickup appointment within our service area.</p>
+      <p><strong>3.</strong> We load it, document every unit, and hand you a signed receipt.</p>
+      <p>By appointment only. We don't post a public address — the pickup is arranged directly with you.</p>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <h2>Service Area</h2>
+      <p>We serve Ada and Canyon counties in the Treasure Valley. If you're outside that area, call and we'll work out the details.</p>
+      
+      <div class="disclaimer">
+        <strong>What we don't claim:</strong>
+        <ul>
+          <li>We do not claim blanket wipe certification or data destruction guarantees.</li>
+          <li>We do not claim trailer-level tracking numbers or locked-bin drops.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Ready to Schedule Server Rack Removal?</h2>
+      <p>Call +1-808-498-1125 or email team@sentinelitad.com to arrange your server rack removal appointment. We coordinate pickup timing and provide signed documentation of your equipment handoff.</p>
+      <a href="tel:+180****1125" class="cta-button">Schedule Pickup</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Sentinel IT Asset Disposal and Logistics — DBA under Growth Web Development LLC</p>
+      <p>IT hardware disposal, separate from BeyondSaaS AI implementation.</p>
+      <p>&copy; 2026 Growth Web Development LLC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Sentinel IT Asset Disposal and Logistics",
+    "description": "Server rack removal and bulk equipment pickup. Free pickup for 10+ computers or any server load. Signed receipt on every job.",
+    "url": "https://sentinelitad.com",
+    "telephone": "+1-808-498-1125",
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Ada and Canyon counties, Treasure Valley"
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Growth Web Development LLC"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://sentinelitad.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Server Rack Removal",
+        "item": "https://sentinelitad.com/server-rack-removal"
+      }
+    ]
+  }
+  </script>
+</body>
+</html>
