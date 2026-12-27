@@ -4,12 +4,20 @@
   "slug": "nonprofit-office-electronics-pickup",
   "navLabel": "Nonprofit Pickup",
   "hero": {
-    "h1": "Sentinel nonprofit office electronics pickup",
-    "subtitle": "Secure IT asset disposal for Treasure Valley nonprofits. Free pickup for qualifying loads, documented custody, and signed receipts on every job.",
-    "cta": {
-      "text": "Request nonprofit pickup",
-      "href": "/request-pickup"
-    }
+    "eyebrow": "Treasure Valley nonprofits",
+    "title": "Sentinel nonprofit office electronics pickup",
+    "body": "Secure IT asset disposal for Treasure Valley nonprofits. Free pickup for qualifying loads, documented custody, and signed receipts on every job.",
+    "bullets": [
+      "Free pickup for 10+ computers or laptops",
+      "Signed receipt on every job",
+      "Local Meridian operator"
+    ],
+    "ctas": [
+      {
+        "label": "Request nonprofit pickup",
+        "href": "/request-pickup?utm_source=website&utm_medium=organic&utm_campaign=sen-1520-nonprofit&utm_content=hero-cta"
+      }
+    ]
   },
   "cards": [
     {
