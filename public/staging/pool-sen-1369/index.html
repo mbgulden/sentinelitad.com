@@ -7,8 +7,9 @@
   <meta name="description" content="Free pickup for 10+ computers in Ada and Canyon counties. Signed receipt on every job. Call +1-808-498-1125 for clinic workstation pickup.">
   <meta name="robots" content="noindex, nofollow">
   <link rel="stylesheet" href="/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="staging-page">
 
 <header class="topbar">
   <div class="topbar-msg">🏷️ Free pickup for 10+ computers, servers, or networking loads.</div>
@@ -23,8 +24,8 @@
     <span class="nav-logo-main">Sentinel ITAD</span>
     <span class="nav-logo-sub">Treasure Valley</span>
   </a>
-  <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
-  <div class="nav-links">
+  <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  <div class="nav-links" id="primary-nav">
     <a href="/pickup.html">Pickup</a>
     <a href="/how-pickup-works.html">How It Works</a>
     <a href="/pricing.html">Pricing</a>
@@ -152,5 +153,6 @@
   </div>
 </footer>
 
+<script src="/nav.js" defer></script>
 </body>
 </html>

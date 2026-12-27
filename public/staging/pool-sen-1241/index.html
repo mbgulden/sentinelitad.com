@@ -17,7 +17,7 @@
     <link rel="canonical" href="https://sentinelitad.com/staging/pool-sen-1241/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
     <script type="application/ld+json">
     {
@@ -83,11 +83,12 @@
     }
     </script>
 </head>
-<body class="sentinel-body">
+<body class="staging-page sentinel-body">
     <header class="site-header">
         <div class="header-inner">
             <a href="/" class="logo">Sentinel ITAD</a>
-            <nav class="main-nav">
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav id="primary-nav" class="main-nav">
                 <a href="/#services">Services</a>
                 <a href="/#process">Process</a>
                 <a href="/#pickup">Pickup</a>
@@ -193,5 +194,6 @@
             <p>&copy; 2026 Sentinel IT Asset Disposal and Logistics. A DBA under Growth Web Development LLC.</p>
         </div>
     </footer>
+<script src="/nav.js" defer></script>
 </body>
 </html>

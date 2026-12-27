@@ -11,8 +11,9 @@
 .hero-card ul, .hero-card li { text-align: left; }
 .hero-card ul { list-style-position: inside; }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="staging-page">
 <header class="topbar">
 <p>Funeral home office surplus desktop pickup. Free pickup for 10 or more computers or laptops, or any server or networking load. A signed receipt is provided on every job.</p>
 <p><a href="tel:+180****1125">+1-808-498-1125</a> · <a href="mailto:team@sentinelitad.com">team@sentinelitad.com</a></p>
@@ -22,7 +23,8 @@
 <span class="brand-mark" aria-hidden="true">S</span>
 <span>Sentinel IT Asset Disposal &amp; Logistics</span>
 </a>
-<nav aria-label="Primary navigation">
+<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav id="primary-nav" aria-label="Primary navigation">
 <a href="/">Home</a>
 <a href="/how-pickup-works.html">How pickup works</a>
 <a href="/faq.html">FAQ</a>
@@ -88,5 +90,6 @@
 <footer class="site-footer">
 <p>© 2026 Sentinel IT Asset Disposal &amp; Logistics. A DBA under Growth Web Development LLC. Treasure Valley, Idaho.</p>
 </footer>
+<script src="/nav.js" defer></script>
 </body>
 </html>

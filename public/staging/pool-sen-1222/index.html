@@ -25,8 +25,10 @@
     "description": "Free pickup for 10 or more computers or laptops for nonprofit organizations in Ada and Canyon counties. Signed receipt provided on every job."
   }
   </script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="staging-page">
   <header class="site-header">
   <div class="topbar">
     <div class="topbar-msg">🏷️ Free pickup for 10+ computers, servers, or networking loads.</div>
@@ -41,8 +43,8 @@
       <span class="nav-logo-main">Sentinel ITAD</span>
       <span class="nav-logo-sub">Treasure Valley</span>
     </a>
-    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
-    <div class="nav-links">
+    <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+    <div class="nav-links" id="primary-nav">
       <a href="/pickup.html">Pickup</a>
       <a href="/how-pickup-works.html">How It Works</a>
       <a href="/pricing.html">Pricing</a>
@@ -58,20 +60,20 @@
         <div class="eyebrow">Nonprofit Technology Disposal</div>
         <h1>Free Computer Pickup for Nonprofit Organizations</h1>
         <p class="lede">Sentinel ITAD provides free bulk lot pickup for nonprofit organizations disposing of surplus office computers. This service handles IT asset disposal and operates separately from any AI implementation work.</p>
-        
+
         <ul class="hero-bullets">
           <li>Free pickup for 10+ computers or laptops</li>
           <li>Signed receipt on every job</li>
           <li>By appointment</li>
           <li>Serving Ada and Canyon counties</li>
         </ul>
-        
+
         <div class="hero-cta">
           <a href="tel:+18084981125" class="button primary">Call 808-498-1125</a>
           <a href="mailto:team@sentinelitad.com?subject=Nonprofit%20pickup%20request" class="button secondary">Email team@sentinelitad.com</a>
         </div>
       </div>
-      
+
       <div class="hero-card">
         <img src="/assets/pickup-1.jpg" alt="Technology disposal service">
         <figcaption>Free secure disposal documented at collection with a signed receipt.</figcaption>
@@ -103,29 +105,29 @@
       <div class="section-head">
         <h2>Pricing Overview</h2>
       </div>
-      
+
       <div class="grid">
         <div class="card">
           <h3>Free Pickup</h3>
           <p>Pickup is free when you have 10 or more computers or laptops, or any server or networking load.</p>
         </div>
-        
+
         <div class="card">
           <h3>Small Load</h3>
           <p>A small load is $75 flat, waived when the gear has buyback value.</p>
         </div>
-        
+
         <div class="card">
           <h3>Outside Service Area</h3>
           <p>Outside Ada and Canyon counties, a $50 trip fee applies case by case and is waived on a qualifying load.</p>
         </div>
-        
+
         <div class="card">
           <h3>Monitors and Panels</h3>
           <p>CRT monitors and TVs are $25 each with a qualifying load. Flat panels are $15 each only when the load misses the minimum. They are free when the load meets it.</p>
         </div>
       </div>
-      
+
       <div class="warning-strip">
         <strong>Every job includes a signed receipt.</strong> Free secure disposal is documented at collection with a signed receipt.
       </div>
@@ -154,5 +156,6 @@
   </footer>
 
   <script src="/script.js"></script>
+<script src="/nav.js" defer></script>
 </body>
 </html>

@@ -13,8 +13,9 @@ main{max-width:760px;margin:0 auto;padding:2rem 1.5rem;line-height:1.6}
 main h1{line-height:1.2}
 main h2{margin:1.5rem 0 .5rem}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="staging-page">
 <div class="staging-banner">STAGING PREVIEW — NOT FOR PUBLICATION</div>
 <header>
 <div class="topbar">
@@ -26,7 +27,8 @@ main h2{margin:1.5rem 0 .5rem}
 </div>
 <nav class="site-nav">
 <a href="/" class="nav-logo"><span class="nav-logo-main">Sentinel ITAD</span> <span class="nav-logo-sub">Treasure Valley</span></a>
-<div class="nav-links">
+<button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="nav-links" id="primary-nav">
 <a href="/pickup.html">Pickup</a>
 <a href="/how-pickup-works.html">How It Works</a>
 <a href="/pricing.html">Pricing</a>
@@ -56,5 +58,6 @@ Email: <a href="mailto:team@sentinelitad.com">team@sentinelitad.com</a></p>
 </main>
 <footer class="site-footer">
 </footer>
+<script src="/nav.js" defer></script>
 </body>
 </html>

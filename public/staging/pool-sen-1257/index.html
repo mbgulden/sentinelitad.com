@@ -6,38 +6,26 @@
   <meta name="robots" content="noindex,nofollow">
   <title>Surplus Computer Pickup for Property Management Offices | Sentinel ITAD</title>
   <meta name="description" content="Free surplus computer pickup for property management offices in Ada and Canyon counties. 10 or more computers or laptops, or any server or networking load. Signed receipt at pickup.">
-  <style>
-    :root { --bg: #0f172a; --surface: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    .staging-banner { background: #7c2d12; color: #fed7aa; padding: 0.5rem 1rem; text-align: center; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; }
-    header { background: var(--surface); padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
-    header .brand { color: var(--accent); font-weight: 700; text-decoration: none; font-size: 1.1rem; }
-    nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
-    nav a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
-    nav a:hover { color: var(--accent); }
-    header .nav-cta { background: var(--accent); color: var(--bg); padding: 0.5rem 1rem; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 0.9rem; }
-    main { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem; }
-    h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 1rem; color: var(--accent); }
-    h2 { font-size: 1.25rem; margin: 1.75rem 0 0.5rem; color: var(--text); }
-    p { margin-bottom: 1rem; color: var(--text); }
-    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
-    .back-link { display: inline-block; margin-top: 1.5rem; color: var(--accent); text-decoration: none; font-size: 0.9rem; }
-    .back-link:hover { text-decoration: underline; }
-  </style>
+
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="staging-page">
   <div class="staging-banner">STAGING PREVIEW - NOT FOR PUBLICATION</div>
 
-  <header>
-    <a class="brand" href="/" aria-label="Sentinel ITAD home">Sentinel ITAD</a>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/services">Services</a>
-      <a href="/contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="mailto:team@sentinelitad.com?subject=Property%20Management%20Office%20computer%20pickup">Request pickup</a>
-  </header>
+  <header class="site-header">
+  <a class="brand" href="/" aria-label="Sentinel ITAD home"><img class="brand-logo" src="/assets/logo.svg" alt="" width="32" height="32"><span>Sentinel ITAD</span></a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav id="primary-nav">
+    <a href="/#services">Services</a>
+    <a href="/msp-feeder-bin.html">MSP bins</a>
+    <a href="/how-pickup-works.html">Pickup process</a>
+    <a href="/we-buy-used-it-equipment.html">We buy gear</a>
+    <a href="/faq.html">FAQ</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="/request-pickup">Request pickup</a>
+</header>
 
   <main>
     <h1>Surplus Computer Pickup for Property Management Offices</h1>
@@ -102,5 +90,6 @@
   <footer>
     <p><a class="back-link" href="/">&larr; Back to Sentinel ITAD home</a></p>
   </footer>
+<script src="/nav.js" defer></script>
 </body>
 </html>
