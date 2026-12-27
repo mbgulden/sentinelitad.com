@@ -15,7 +15,30 @@
       }
     ]
   },
-  "cards": [],
+  "cards": [
+    {
+      "title": "Sentinel accounting firm workstation retirement",
+      "body": "When an accounting office replaces workstations, the retirement plan covers intake, data-bearing media handling, and a signed receipt for every job. Free pickup for 10 or more computers or laptops, or any server or networking load. By appointment, serving Ada and Canyon counties in the Treasure Valley.",
+      "href": "/request-pickup?utm_source=how-pickup-works&utm_medium=internal&utm_campaign=pool-sen-1442-accounting-firm"
+    }
+  ],
   "trustItems": [],
-  "steps": []
+  "steps": [],
+  "primaryCta": {
+    "eyebrow": "Accounting firm workstation retirement",
+    "title": "Retire accounting firm workstations with a documented handoff",
+    "body": "A signed receipt is provided on every job. Request pickup or call +1-808-498-1125.",
+    "ctas": [
+      {
+        "label": "Request accounting workstation pickup",
+        "href": "/request-pickup?utm_source=how-pickup-works&utm_medium=internal&utm_campaign=pool-sen-1442-accounting-firm",
+        "variant": "primary"
+      },
+      {
+        "label": "Call +1-808-498-1125",
+        "href": "tel:+180****1125",
+        "variant": "secondary"
+      }
+    ]
+  }
 }
