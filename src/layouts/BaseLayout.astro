@@ -9,6 +9,7 @@ interface Props {
   canonical?: string;
 }
 const { title, description, canonical = Astro.url.pathname } = Astro.props;
+const isStaging = Astro.url.pathname.startsWith("/staging/");
 const canonicalUrl = new URL(canonical, "https://sentinelitad.com").toString();
 ---
 <!doctype html>
@@ -17,6 +18,7 @@ const canonicalUrl = new URL(canonical, "https://sentinelitad.com").toString();
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    {isStaging && <meta name="robots" content="noindex,nofollow" />}
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
