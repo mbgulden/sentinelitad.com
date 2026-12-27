@@ -53,9 +53,9 @@ When changing visual style, update **all four**: CSS, tokens, module docs, and r
 | `--dark-2` | `#101923` | Scoped dark gradient only |
 | `--dark-text` | `#f5f7fb` | Text inside dark sections |
 | `--dark-muted` | `#b9c2d2` | Muted text inside dark sections |
-| `--teal` | `#087f70` | Main accent, links, check marks |
-| `--teal-bright` | `#38f2d0` | Accent inside dark modules |
-| `--blue` | `#285fbd` | Secondary accent |
+| `--brand` | `#163B52` | Main accent, links, check marks |
+| `--brand-bright` | `#38f2d0` | Accent inside dark modules |
+| `--accent` | `#3CC2D3` | Secondary accent |
 | `--warn` | `#9a6700` | Warning/caution labels |
 
 Typed mirror: `src/theme/tokens.ts`.
@@ -75,7 +75,7 @@ Typed mirror: `src/theme/tokens.ts`.
 
 ## Typography
 
-- Body: `Inter, system-ui, -apple-system, Segoe UI, sans-serif`
+- Body: `IBM Plex Sans, system-ui, -apple-system, Segoe UI, sans-serif`
 - Mono/eyebrows: `Geist Mono, monospace`
 - H1: large, tight, trust-forward; do not use paragraph walls in the hero.
 - Eyebrow labels: uppercase mono, teal, short.
