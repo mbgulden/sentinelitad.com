@@ -8,6 +8,7 @@ name: Deploy Sentinel site
 
 jobs:
   deploy:
+    environment: ${{ github.ref_name == 'ned/initial-website' && 'sentinel-prod' || 'sentinel-preview' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
