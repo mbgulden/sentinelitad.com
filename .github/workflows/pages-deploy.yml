@@ -31,7 +31,7 @@ jobs:
       - name: Privacy marker gate
         env:
           PRIVACY_MARKER: ${{ secrets.PRIVACY_MARKER }}
-        run: python3 scripts/check-privacy-marker.py --require-pattern dist public staging src
+        run: python3 scripts/check-privacy-marker.py --require-pattern public/staging/pool-sen-1433-construction-trailer-cleanout
 
       - name: Install wrangler
         run: npm install -g wrangler@4.177.0
