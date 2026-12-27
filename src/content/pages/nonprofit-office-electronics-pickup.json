@@ -1,0 +1,56 @@
+{
+  "title": "Sentinel nonprofit office electronics pickup | Sentinel ITAD Treasure Valley",
+  "description": "Secure electronics disposal for Treasure Valley nonprofits. Free pickup for 10+ computers or laptops, signed receipt on every job. Local Meridian operator, documented custody.",
+  "slug": "nonprofit-office-electronics-pickup",
+  "navLabel": "Nonprofit Pickup",
+  "hero": {
+    "h1": "Sentinel nonprofit office electronics pickup",
+    "subtitle": "Secure IT asset disposal for Treasure Valley nonprofits. Free pickup for qualifying loads, documented custody, and signed receipts on every job.",
+    "cta": {
+      "text": "Request nonprofit pickup",
+      "href": "/request-pickup"
+    }
+  },
+  "cards": [
+    {
+      "title": "Free pickup for 10+ computers or laptops",
+      "description": "Nonprofits with 10 or more computers, laptops, or any server/networking load qualify for free pickup. Smaller loads: $75 flat, waived when gear has buyback value.",
+      "source": "SEN-OFFER-FREE-PICKUP, SEN-PRICE-SMALL-LOAD"
+    },
+    {
+      "title": "Documented custody and signed receipt",
+      "description": "Every nonprofit job includes a signed receipt. Data-bearing media separated and routed for wipe, destruction, return, or downstream processing with documentation where required.",
+      "source": "SEN-OFFER-RECEIPT, SEN-FREE-SECURE-DISPOSAL"
+    },
+    {
+      "title": "Local Meridian operator",
+      "description": "Based in Meridian, serving Ada and Canyon counties in the Treasure Valley. Hours are by appointment. Call or text 808-498-1125 to schedule nonprofit pickup.",
+      "source": "SEN-SERVICE-AREA, SEN-HOURS, SEN-PHONE"
+    }
+  ],
+  "trustItems": [
+    "Free pickup for 10+ computers or laptops, or any server or networking load",
+    "Signed receipt on every job",
+    "Local Meridian operator serving Treasure Valley",
+    "Data-bearing media handled separately with documentation",
+    "Hours by appointment"
+  ],
+  "steps": [
+    {
+      "title": "Scope your nonprofit electronics",
+      "description": "Send rough counts of computers, laptops, servers, and networking gear. Include pickup location and any data-bearing media."
+    },
+    {
+      "title": "Schedule nonprofit pickup",
+      "description": "We schedule pickup for qualifying loads (10+ computers, any server/networking). Smaller loads: $75 flat, waived when gear has buyback value."
+    },
+    {
+      "title": "Documented intake",
+      "description": "Assets sorted into reuse, resale, data-media, and downstream recycling paths. Signed receipt provided on every job."
+    },
+    {
+      "title": "Disposition and receipt",
+      "description": "You receive pickup receipt and asset/media log. Data-bearing media routed for wipe, destruction, or downstream processing with documentation where required."
+    }
+  ]
+}
