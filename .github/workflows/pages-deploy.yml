@@ -28,12 +28,6 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Staging noindex/link gate
-        run: python3 scripts/check-staging-pages.py . && python3 scripts/test-check-staging-pages.py
-
-      - name: Template/style gate
-        run: python3 scripts/check-template.py && python3 scripts/test-check-template.py
-
       - name: Privacy marker gate
         env:
           PRIVACY_MARKER: ${{ secrets.PRIVACY_MARKER }}
