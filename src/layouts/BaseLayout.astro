@@ -9,6 +9,7 @@ interface Props {
   canonical?: string;
 }
 const { title, description, canonical = Astro.url.pathname } = Astro.props;
+const isStaging = Astro.url.pathname.startsWith("/staging/");
 const canonicalUrl = new URL(canonical, "https://sentinelitad.com").toString();
 ---
 <!doctype html>
@@ -17,11 +18,12 @@ const canonicalUrl = new URL(canonical, "https://sentinelitad.com").toString();
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    {isStaging && <meta name="robots" content="noindex,nofollow" />}
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Geist+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <SiteHeader />
@@ -29,5 +31,6 @@ const canonicalUrl = new URL(canonical, "https://sentinelitad.com").toString();
       <slot />
     </main>
     <SiteFooter />
+    <script src="/nav.js" defer></script>
   </body>
 </html>

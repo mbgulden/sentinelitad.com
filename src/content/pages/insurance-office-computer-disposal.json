@@ -1,0 +1,48 @@
+{
+  "title": "Insurance Office Computer Disposal Pickup | Sentinel ITAD Treasure Valley",
+  "description": "Free computer and laptop pickup for insurance offices with 10+ devices, any server load, or networking gear in Ada and Canyon counties. Signed receipt on every job.",
+  "slug": "/insurance-office-computer-disposal",
+  "navLabel": "Insurance Office Disposal",
+  "hero": {
+    "eyebrow": "Ada and Canyon Counties",
+    "title": "Insurance Office Computer Disposal Pickup",
+    "body": "Retiring computers from an insurance office? Sentinel provides free pickup for 10 or more computers or laptops, or any server or networking load. A signed receipt is provided on every job.",
+    "ctas": [
+      {
+        "label": "Start a pickup request",
+        "href": "/#contact",
+        "variant": "primary"
+      },
+      {
+        "label": "Call / text 808-498-1125",
+        "href": "tel:+180****1125",
+        "variant": "secondary"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "title": "Free Pickup Threshold",
+      "body": "Free pickup for 10 or more computers or laptops, or any server or networking load. Smaller loads quoted based on volume and access."
+    },
+    {
+      "title": "Documented Custody",
+      "body": "Pickup records, ticket IDs, serial/media notes, and disposition records where the job requires them. Signed receipt provided on every job."
+    },
+    {
+      "title": "Service Area",
+      "body": "Based in Meridian, serving Ada and Canyon counties in the Treasure Valley: Boise, Meridian, Nampa, Eagle, and surrounding areas."
+    }
+  ],
+  "trustItems": [
+    {
+      "title": "Local accountability",
+      "body": "Based in Meridian, operated by Sentinel IT Asset Disposal and Logistics, a DBA under Growth Web Development LLC."
+    },
+    {
+      "title": "Documented compliance",
+      "body": "Pickup receipts and documented custody provided on every job. Data handling documented with care for your retired assets."
+    }
+  ],
+  "steps": []
+}
