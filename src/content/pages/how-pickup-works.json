@@ -1,12 +1,12 @@
 {
-  "title": "How Pickup Works | Sentinel ITAD",
-  "description": "How Sentinel ITAD documents pickup, intake, data-bearing media handling, disposition, and downstream routing for retired business technology.",
+  "title": "Sentinel accounting firm workstation retirement | How Pickup Works | Sentinel ITAD",
+  "description": "Sentinel accounting firm workstation retirement in the Treasure Valley: free pickup for 10 or more computers or laptops, signed receipt on every job, by appointment in Ada and Canyon counties.",
   "slug": "/how-pickup-works",
   "navLabel": "How Pickup Works",
   "hero": {
-    "eyebrow": "Editable in EmDash",
-    "title": "How Pickup Works",
-    "body": "How Sentinel ITAD documents pickup, intake, data-bearing media handling, disposition, and downstream routing for retired business technology.",
+    "eyebrow": "How pickup works",
+    "title": "Sentinel accounting firm workstation retirement",
+    "body": "Document the handoff. Then make the pile go away. Free pickup for 10 or more computers or laptops, or any server or networking load. A signed receipt is provided on every job. By appointment in Ada and Canyon counties in the Treasure Valley.",
     "ctas": [
       {
         "label": "Contact Sentinel",
@@ -36,7 +36,7 @@
       },
       {
         "label": "Call +1-808-498-1125",
-        "href": "tel:+180****1125",
+        "href": "tel:+18084981125",
         "variant": "secondary"
       }
     ]
