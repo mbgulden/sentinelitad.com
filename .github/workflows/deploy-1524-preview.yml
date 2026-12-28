@@ -1,6 +1,6 @@
 name: Deploy POOL-SEN-1524 Preview
 
-on:
+'on':
   workflow_dispatch:
 
 jobs:
