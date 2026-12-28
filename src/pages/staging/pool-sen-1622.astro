@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Hero from "../../components/Hero.astro";
+---
+<BaseLayout 
+  title="Sentinel printer fleet disposal pickup in the Treasure Valley"
+  description="Free pickup for 10 or more computers or laptops, or any server or networking load, in Ada and Canyon counties. Signed receipt on every job."
+  canonical="/staging/pool-sen-1622"
+>
+  <Hero 
+    eyebrow="Staging Preview"
+    title="Sentinel printer fleet disposal pickup"
+    body="Free pickup for 10 or more computers or laptops, or any server or networking load. A signed receipt is provided on every job. Service area: Ada and Canyon counties in the Treasure Valley."
+    ctas={[
+      { label: "Request pickup", href: "/#contact", variant: "primary" },
+      { label: "See how pickup works", href: "/how-pickup-works", variant: "secondary" }
+    ]}
+  />
+  
+  <section class="section">
+    <div class="section-inner">
+      <p class="lede">When your office upgrades or replaces printers, those units don't just disappear. Printer fleet disposal requires planning, and Sentinel IT Asset Disposal and Logistics makes it straightforward with free bulk pickup and free pickup for 10 or more computers or laptops, or any server or networking load.</p>
+      
+      <h2>How Pickup Works</h2>
+      <p>Sentinel provides pickup by appointment, so you schedule a time that works for your office or facility. When disposing of multiple printers at once, the free bulk pickup service handles large volumes without additional charges.</p>
+      <p>Whether you're clearing out a single office printer or replacing an entire fleet, the pickup process is simple: book your appointment, have the equipment ready, and receive your signed receipt.</p>
+      
+      <h2>What You Receive</h2>
+      <p>Every pickup includes a signed receipt, giving you documentation that the equipment was collected. This applies whether you're disposing of a single printer or an entire fleet.</p>
+      
+      <h2>Service Area</h2>
+      <p>Sentinel provides pickup service in Ada and Canyon counties in the Treasure Valley. This coverage area allows us to serve businesses across the Treasure Valley efficiently and reliably.</p>
+      
+      <h2>How to Get Started</h2>
+      <p>To schedule a pickup, contact Sentinel and arrange an appointment. The free pickup service applies when you have 10 or more computers or laptops, or any server or networking load, ready for disposal.</p>
+      
+      <div class="disclaimer">
+        <p><strong>Sentinel IT Asset Disposal and Logistics</strong> is a DBA under Growth Web Development LLC. This staging preview is for approval only and is not published. Service area: Ada and Canyon counties in the Treasure Valley. Hours: by appointment.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .section {
+    padding: 4rem 2rem;
+  }
+  .section-inner {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  .lede {
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+    margin: 2rem 0 1rem;
+    color: #0f172a;
+  }
+  p {
+    margin-bottom: 1rem;
+    color: #334155;
+    line-height: 1.7;
+  }
+  .disclaimer {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #cbd5e1;
+    font-size: 0.9rem;
+    color: #64748b;
+  }
+</style>
