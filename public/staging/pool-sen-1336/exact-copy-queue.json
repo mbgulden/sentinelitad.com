@@ -1,0 +1,34 @@
+{
+  "task": "POOL-SEN-1336",
+  "slug": "sentinel-real-estate-office-surplus-computer-pickup",
+  "pr_url": null,
+  "pr_reason": "PR-GUARD blocks fleet workers from opening PRs; Michael assembles the integration PR",
+  "branch": "ned/pool-sen-1336-real-estate-office-surplus",
+  "base": "main",
+  "commit": "b06f9b0c01db55939cb324e06d3b047124c0d5fd",
+  "files": [
+    "public/staging/pool-sen-1336/index.html",
+    "public/staging/pool-sen-1336/exact-copy-queue.json"
+  ],
+  "preview": {
+    "verified_url": "http://127.0.0.1:8129/staging/pool-sen-1336/",
+    "shared_url": "http://127.0.0.1:8128/staging/pool-sen-1336/",
+    "shared_url_status": 404,
+    "note": "Shared :8128 snapshot serves an older pool-sen-1320 worktree and does not include this page; preview verified on a dedicated local server serving this repo's built dist/staging."
+  },
+  "mobile_check": {
+    "viewport": "390x844",
+    "horizontal_overflow": false,
+    "client_width": 390,
+    "scroll_width": 390,
+    "max_element_overflow": 0
+  },
+  "claims": {
+    "no_certification_claim": true,
+    "no_insurance_or_coverage_claim": true,
+    "no_soc_claim": true,
+    "no_loose_lithium_eligibility_claim": true,
+    "approved_facts_only": true
+  },
+  "built": true
+}

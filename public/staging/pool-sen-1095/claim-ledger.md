@@ -1,19 +1,18 @@
-# Claim Ledger: POOL-SEN-1095 Veterinary Hospital Surplus Computer Pickup
+# Claim ledger — POOL-SEN-1095 veterinary clinic surplus computer pickup
 
-manifest_id: mf-0047e1b7468632481590bd80
+manifest_id: mf-61ec5ae8b5a2a04fd9468291
 
-| # | Claim Text | Fact ID | Status |
-|---|------------|---------|--------|
-| 1 | Free pickup applies when you have 10 or more computers or laptops, or any server or networking load. | SEN-OFFER-FREE-PICKUP | MAPPED |
-| 2 | A signed receipt is provided on every job. | SEN-OFFER-RECEIPT | MAPPED |
-| 3 | We do not claim certifications (no insurance claim on page). | SEN-NO-INSURANCE | MAPPED |
-| 4 | We do not claim certifications. | SEN-NO-CERTIFICATION | MAPPED |
-| 5 | We do not claim more on data handling than our tooling proves. | SEN-NO-WIPE-OVERCLAIM | MAPPED |
-| 6 | No trailer or locked-bin numbers on page. | SEN-NO-TRAILER-NUMBERS | MAPPED |
-| 7 | We serve Ada and Canyon counties in the Treasure Valley. | SEN-SERVICE-AREA | MAPPED |
-| 8 | Hours are by appointment. Pickup is by appointment only. | SEN-HOURS | MAPPED |
-| 9 | Phone: +1-808-498-1125 | SEN-PHONE | MAPPED |
-| 10 | Email: team@sentinelitad.com | SEN-EMAIL | MAPPED |
-| 11 | Canonical host sentinelitad.com (live site). | SEN-SITE-LIVE | MAPPED |
+| claim | fact_id | quote |
+|---|---|---|
+| Free pickup for 10 or more computers or laptops, or any server or networking load | SEN-OFFER-FREE-PICKUP | "Free pickup for 10 or more computers or laptops, or any server or networking load." |
+| A signed receipt is provided on every job | SEN-OFFER-RECEIPT | "A signed receipt is provided on every job." |
+| A small load is $75 flat, waived when the gear has buyback value | SEN-PRICE-SMALL-LOAD | "A small load is $75 flat, waived when the gear has buyback value." |
+| Outside Ada and Canyon counties a $50 trip fee applies case by case, waived on a qualifying load | SEN-PRICE-TRIP-FEE | "Outside Ada and Canyon counties a $50 trip fee applies case by case, waived on a qualifying load." |
+| CRT monitors and TVs are $25 each with a qualifying load, with receipt | SEN-PRICE-CRT | "CRT monitors and TVs are $25 each with a qualifying load, with receipt." |
+| Flat panels are $15 each only when the load misses the computer, server, or network minimum, and free when it meets it | SEN-PRICE-FLAT-PANEL | "Flat panels are $15 each only when the load misses the computer, server, or network minimum, and free when it meets it." |
+| The service area is Ada and Canyon counties in the Treasure Valley | SEN-SERVICE-AREA | "The service area is Ada and Canyon counties in the Treasure Valley." |
+| Hours are by appointment | SEN-HOURS | "Hours are by appointment." |
+| Phone +1-808-498-1125 | SEN-PHONE | "The public phone is +1-808-498-1125." |
+| Email team@sentinelitad.com | SEN-EMAIL | "The public email is team@sentinelitad.com." |
 
-Total claims mapped: 11/11 packet fact IDs. No claim on the page is outside the packet.
+Public copy contains no other factual claims. Prohibition facts (SEN-NO-INSURANCE, SEN-NO-CERTIFICATION, SEN-NO-WIPE-OVERCLAIM, SEN-NO-TRAILER-NUMBERS, SEN-NO-SENDS) are honored by omission: none of that wording appears in the public page.
