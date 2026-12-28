@@ -1,15 +1,19 @@
 {
   "title": "Sentinel nonprofit office electronics pickup | Sentinel ITAD Treasure Valley",
   "description": "Secure electronics disposal for Treasure Valley nonprofits. Free pickup for 10+ computers or laptops, signed receipt on every job. Local Meridian operator, documented custody.",
-  "slug": "nonprofit-office-electronics-pickup",
+  "slug": "/nonprofit-office-electronics-pickup",
   "navLabel": "Nonprofit Pickup",
   "hero": {
-    "h1": "Sentinel nonprofit office electronics pickup",
-    "subtitle": "Secure IT asset disposal for Treasure Valley nonprofits. Free pickup for qualifying loads, documented custody, and signed receipts on every job.",
-    "cta": {
-      "text": "Request nonprofit pickup",
-      "href": "/request-pickup"
-    }
+    "eyebrow": "Ada and Canyon Counties",
+    "title": "Sentinel nonprofit office electronics pickup",
+    "body": "Secure IT asset disposal for Treasure Valley nonprofits. Free pickup for qualifying loads, documented custody, and signed receipts on every job.",
+    "ctas": [
+      {
+        "label": "Request nonprofit pickup",
+        "href": "/request-pickup",
+        "variant": "primary"
+      }
+    ]
   },
   "cards": [
     {
