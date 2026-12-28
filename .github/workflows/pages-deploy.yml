@@ -8,6 +8,7 @@ name: Deploy Sentinel site
 
 jobs:
   deploy:
+    environment: sentinel-preview
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
