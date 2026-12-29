@@ -1,0 +1,60 @@
+{
+  "title": "Sentinel free pickup claims cleanup | Sentinel ITAD Treasure Valley",
+  "description": "Free IT equipment pickup for 10+ computers or laptops in Treasure Valley. Signed receipt on every job. Local Meridian operator, documented custody.",
+  "slug": "/free-pickup-claims-cleanup",
+  "navLabel": "Free Pickup",
+  "hero": {
+    "eyebrow": "Ada and Canyon Counties",
+    "title": "Sentinel pickup claims cleanup",
+    "body": "Clear retired IT equipment with free pickup for qualifying loads, documented custody, and signed receipts on every job.",
+    "ctas": [
+      {
+        "label": "Request pickup",
+        "href": "/request-pickup",
+        "variant": "primary"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "title": "Free pickup for 10+ computers or laptops",
+      "description": "Nonprofits, offices, and businesses with 10 or more computers, laptops, or any server/networking load qualify for free pickup. Smaller loads: $75 flat, waived when gear has buyback value.",
+      "source": "SEN-OFFER-FREE-PICKUP"
+    },
+    {
+      "title": "Documented custody and signed receipt",
+      "description": "Every job includes a signed receipt. Data-bearing media separated and routed for wipe, destruction, return, or downstream processing with documentation where required.",
+      "source": "SEN-OFFER-RECEIPT"
+    },
+    {
+      "title": "Local Meridian operator",
+      "description": "Based in Meridian, serving Ada and Canyon counties in the Treasure Valley. Hours are by appointment. Call or text 808-498-1125 to schedule pickup.",
+      "source": "SEN-SERVICE-AREA"
+    }
+  ],
+  "trustItems": [
+    "Free pickup for 10+ computers or laptops, or any server or networking load",
+    "Signed receipt on every job",
+    "Local Meridian operator serving Treasure Valley",
+    "Data-bearing media handled separately",
+    "Reusable gear recovered before recycling"
+  ],
+  "steps": [
+    {
+      "title": "Tell us what you have",
+      "body": "Rough quantities are fine. Let us know if you have data-bearing media (hard drives, SSDs, NVMe storage) so we can stage the job properly."
+    },
+    {
+      "title": "We schedule by appointment",
+      "body": "Pickups are by-appointment. We show up when you need us, with the equipment handling ready to go."
+    },
+    {
+      "title": "Documented handoff",
+      "body": "When we arrive, we document the handoff with a signed receipt. You get confirmation that we took possession of your equipment."
+    },
+    {
+      "title": "Assets sorted into clear paths",
+      "body": "After pickup, your equipment moves through our intake process: reuse, resale, part-out, data-media processing, return, or downstream recycling."
+    }
+  ]
+}
