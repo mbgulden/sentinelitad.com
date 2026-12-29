@@ -34,6 +34,12 @@ jobs:
       - name: Template/style gate
         run: python3 scripts/check-template.py && python3 scripts/test-check-template.py
 
+      - name: Copy staging to dist
+        run: |
+          mkdir -p dist/staging
+          cp -r staging/* dist/staging/
+          ls -la dist/staging/pool-sen-1614-trucking-office-electronics-pickup/
+
       - name: Privacy marker gate
         env:
           PRIVACY_MARKER: ${{ secrets.PRIVACY_MARKER }}
