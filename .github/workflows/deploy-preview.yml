@@ -30,8 +30,12 @@ jobs:
 
       - name: Copy staging to dist
         run: |
+          echo "=== Staging directory contents BEFORE copy ==="
+          ls -la staging/ | grep -E "1606|pool-sen-16" || echo "No 1606 found in source"
+          echo ""
           cp -r staging dist/staging
-          ls -la dist/staging/
+          echo "=== dist/staging contents AFTER copy ==="
+          ls -la dist/staging/ | grep -E "1606|pool-sen-16" || echo "No 1606 found in dest"
 
       - name: Install wrangler
         run: npm install -g wrangler@4.177.0
