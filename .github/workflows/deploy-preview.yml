@@ -3,7 +3,7 @@ name: Deploy preview to Cloudflare Pages
 on:
   push:
     branches:
-      - 'ned/pool-sen-1585-insurance-office-computer-retirement-outcome'
+      - 'ned/pool-sen-1025-signed-receipt-pickup-explainer'
   workflow_dispatch:
 
 jobs:
@@ -30,8 +30,8 @@ jobs:
       - name: Copy staging to dist
         run: |
           cp -r staging dist/staging
-          cp -r public/staging/pool-sen-1585 dist/staging/
-          ls -la dist/staging/
+          cp -r public/staging/pool-sen-1025-signed-receipt-pickup-explainer dist/staging/
+          ls -la dist/staging/pool-sen-1025-signed-receipt-pickup-explainer/
 
       - name: Install wrangler
         run: npm install -g wrangler@4.177.0
