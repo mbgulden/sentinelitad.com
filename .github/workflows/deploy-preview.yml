@@ -30,7 +30,7 @@ jobs:
 
       - name: Copy staging to dist
         run: |
-          cp -r staging dist/staging
+          cp -r public/staging dist/staging
           ls -la dist/staging/
 
       - name: Install wrangler
