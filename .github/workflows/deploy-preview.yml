@@ -36,6 +36,9 @@ jobs:
           cp -r staging dist/staging
           echo "=== dist/staging contents AFTER copy ==="
           ls -la dist/staging/ | grep -E "1606|pool-sen-16" || echo "No 1606 found in dest"
+          echo "=== Checking if directory exists right after copy ==="
+          test -d dist/staging/pool-sen-1606-logistics-office-workstation-retirement && echo "✓ Directory EXISTS" || echo "✗ Directory MISSING"
+          ls dist/staging/pool-sen-1606-logistics-office-workstation-retirement/ 2>/dev/null || echo "Cannot list directory"
 
       - name: Install wrangler
         run: npm install -g wrangler@4.177.0
