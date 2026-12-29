@@ -1,9 +1,9 @@
 name: Deploy preview to Cloudflare Pages
 
-'on':
+on:
   push:
     branches:
-      - 'ned/pool-sen-1615-farm-office'
+      - 'ned/pool-sen-1599-finish-branch'
   workflow_dispatch:
 
 jobs:
@@ -32,8 +32,8 @@ jobs:
         run: |
           mkdir -p dist/staging
           cp -r staging/* dist/staging/
-          cp -r public/staging/pool-sen-1615 dist/staging/
-          ls -la dist/staging/pool-sen-1615/
+          cp -r public/staging/pool-sen-1599 dist/staging/
+          ls -la dist/staging/pool-sen-1599/
 
       - name: Install wrangler
         run: npm install -g wrangler@4.177.0
